@@ -166,7 +166,7 @@ test('homepage uses clear free-access language and Cedar starts on demand', asyn
      before they ask for more — worth pinning rather than sampling. */
   expect(prompts).toEqual([
     'What is Lumecon?',
-    'What is Cedar?',
+    'What is Cedar AI?',
     'How much does it cost?',
     'How is this different from IMPLAN?',
     'How long does an analysis take?',
@@ -267,7 +267,7 @@ test('desktop nav groups the destinations, with no Menu button', async ({ page }
   // Match the link's own label, not its accessible name: each link also
   // carries a one-line description, and "Cedar" is a prefix of the other
   // two destinations.
-  for (const label of ['Cedar Impact', 'Cedar', 'Cedar Grove']) {
+  for (const label of ['Cedar Impact', 'Cedar AI', 'Cedar Grove']) {
     await expect(
       page.locator('#navp-product .nav-panel__text', {
         hasText: new RegExp(`^\\s*${label}\\s*$`),
@@ -1409,7 +1409,7 @@ test('cedar commons sits between Cedar and Cedar Grove in the product menu', asy
   await page.locator('#navt-product').click();
   await expect(page.locator('#navp-product .nav-panel__text')).toHaveText([
     'Cedar Impact',
-    'Cedar',
+    'Cedar AI',
     'Cedar Commons',
     'Cedar Grove',
   ]);
@@ -2432,7 +2432,7 @@ test.describe('the product pages on a phone', () => {
     await page.locator('[data-consent="denied"]').click();
     const fab = page.locator('#cedarFab');
     await expect(fab).toBeVisible();
-    await expect(fab).toContainText('Ask Cedar');
+    await expect(fab).toContainText('Ask Cedar AI');
     await expect(fab.locator('img')).toHaveCount(0);
     await expect(fab.locator('.cedar-fab__dot')).toBeVisible();
     const box = (await fab.boundingBox())!;
