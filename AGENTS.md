@@ -530,9 +530,9 @@ User-facing word choices, everywhere a customer reads:
   Organization = customer entity; Workspace = the collaborative
   space; Analysis = the analytical project; Run = an immutable model
   execution.
-- "Cedar", never "AI assistant"; Cedar is Lumecon's AI economic
+- "Cedar AI", never "AI assistant"; Cedar AI is Lumecon's AI economic
   analyst on every surface, and the site chat is a lightweight
-  Cedar, never a downgraded "site assistant" in schema or copy.
+  Cedar AI, never a downgraded "site assistant" in schema or copy.
 - The platform phrase (founder-approved 2026-08, verbatim): Lumecon
   is "the intelligent economic analysis platform". This is the
   category-level positioning, used in the homepage title, the hero
@@ -545,7 +545,7 @@ User-facing word choices, everywhere a customer reads:
   category wording on Cedar Impact surfaces.
 - "Intelligent", not "AI", is how the products are described. The
   word "AI" appears only where Cedar itself is being explained
-  (the /cedar page, "Cedar, the AI economic analyst" and the
+  (the /cedar page, "Cedar AI, the AI economic analyst" and the
   approved Cedar phrases above). Everywhere else, embed intelligence
   as a quality of the product, not a technology label.
 - The Cedar family (2026-08): Cedar is the brand that ties the
@@ -561,7 +561,7 @@ User-facing word choices, everywhere a customer reads:
     library": the old line invited comparison with data portals and
     undersold the product, which is the connection between a finding
     and what it rests on)
-  - "Cedar, the AI economic analyst, in every plan"
+  - "Cedar AI, the AI economic analyst, in every plan"
   - "Seed, the free account" (2026-08) — the fourth plan, first on
     /pricing: the real platform, where you build a full analysis and
     see your direct effects; indirect, induced and total impact, and
