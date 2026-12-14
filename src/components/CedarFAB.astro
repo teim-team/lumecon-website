@@ -1,17 +1,17 @@
 ---
 /**
- * Cedar launcher anchored to the bottom-right of every page that offers
+ * Cedar AI launcher anchored to the bottom-right of every page that offers
  * it. It is there from the first frame and stays there (owner,
  * 2026-09-27): it no longer waits for the intro or steps aside over
  * tables, prices and the footer, because a launcher that comes and goes
  * reads as broken. It is the same pill as Cedar Press and teim-app: the
- * teal status dot, "Ask Cedar", and whose Cedar it is, with no logo.
- * Click toggles a self-contained Cedar chat panel that lives entirely
+ * teal status dot, "Ask Cedar AI", and whose Cedar AI it is, with no logo.
+ * Click toggles a self-contained Cedar AI chat panel that lives entirely
  * inside this component, so it works the same everywhere it is offered.
  *
- * The greeting note ("Hi, I'm Cedar...") rises above the launcher once
+ * The greeting note ("Hi, I'm Cedar AI...") rises above the launcher once
  * the visitor has scrolled into the page, at every width, and stays until
- * it is dismissed or Cedar is opened. Dismissing it holds for the rest of
+ * it is dismissed or Cedar AI is opened. Dismissing it holds for the rest of
  * the visit.
  *
  * The chat conversation logic itself (classification, API call,
@@ -34,9 +34,9 @@ import CedarChat from './CedarChat.astro';
   id="cedarFab"
   aria-expanded="false"
   aria-controls="cedarFabPanel"
-  aria-label="Ask Cedar"
+  aria-label="Ask Cedar AI"
   data-cedar-visibility="visible"
-  title="Ask Cedar"
+  title="Ask Cedar AI"
 >
   <span class="cedar-fab__dot" aria-hidden="true"></span>
   <span class="cedar-fab__icon cedar-fab__icon--close" aria-hidden="true">
@@ -54,7 +54,7 @@ import CedarChat from './CedarChat.astro';
     </svg>
   </span>
   <span class="cedar-fab__copy">
-    <span class="cedar-fab__label cedar-fab__label--ask">Ask Cedar</span>
+    <span class="cedar-fab__label cedar-fab__label--ask">Ask Cedar AI</span>
     <span class="cedar-fab__context">Lumecon</span>
   </span>
   <span class="cedar-fab__label cedar-fab__label--close">Close</span>
@@ -86,24 +86,24 @@ import CedarChat from './CedarChat.astro';
       <line x1="18" y1="6" x2="6" y2="18"></line>
     </svg>
   </button>
-  {/* Two short lines. The note says who Cedar is and what to ask, and
+  {/* Two short lines. The note says who Cedar AI is and what to ask, and
       nothing more over the page someone is reading. */}
   <p class="cedar-nudge__text">
-    Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+    Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
   </p>
 </div>
 
 {
-  /* Self-contained Cedar chat panel. Hidden until the FAB opens it.
+  /* Self-contained Cedar AI chat panel. Hidden until the FAB opens it.
      Class-scoped (cedar-fab-panel + child .cedar-chat etc.) so it
-     coexists with the inline Cedar chat on the homepage without
+     coexists with the inline Cedar AI chat on the homepage without
      element-id collisions. */
 }
 <div
   class="cedar-fab-panel"
   id="cedarFabPanel"
   role="dialog"
-  aria-label="Ask Cedar"
+  aria-label="Ask Cedar AI"
   aria-modal="true"
   aria-hidden="true"
   hidden
@@ -111,7 +111,7 @@ import CedarChat from './CedarChat.astro';
   <button
     class="cedar-fab-panel__close"
     type="button"
-    aria-label="Close Cedar"
+    aria-label="Close Cedar AI"
     data-cedar-fab-close
   >
     <svg
@@ -129,7 +129,7 @@ import CedarChat from './CedarChat.astro';
 
 <script>
   /* The launcher shell stays small. The full intent bank is loaded only
-     after someone opens Cedar, so a visitor who never uses chat does not
+     after someone opens Cedar AI, so a visitor who never uses chat does not
      pay to download or initialize it. */
   import { trackEvent } from '../lib/observability';
   import { CONSENT_EVENT } from '../lib/consent';
@@ -143,7 +143,7 @@ import CedarChat from './CedarChat.astro';
       bootChat(panel, { surface: 'fab' });
     } catch (error) {
       // A rejected dynamic import is otherwise cached for the rest of the
-      // page session. Clear it so closing and reopening Cedar can retry if a
+      // page session. Clear it so closing and reopening Cedar AI can retry if a
       // transient network interruption was the cause.
       chatModule = undefined;
       throw error;
@@ -170,14 +170,14 @@ import CedarChat from './CedarChat.astro';
       )) {
         control.disabled = loading;
         if (control instanceof HTMLInputElement) {
-          control.placeholder = loading ? 'Opening Cedar…' : 'Ask Cedar a question...';
+          control.placeholder = loading ? 'Opening Cedar AI…' : 'Ask Cedar AI a question...';
         }
       }
     };
 
     // ---- The greeting note ----
     /* It greets on every page until the visitor answers it: dismissing it
-       or opening Cedar holds for the rest of the visit. Merely having seen
+       or opening Cedar AI holds for the rest of the visit. Merely having seen
        it does not, so a visitor who scrolled past it on one page meets it
        again on the next, the way IMPLAN's does. */
     const nudge = document.getElementById('cedarNudge');
@@ -226,12 +226,12 @@ import CedarChat from './CedarChat.astro';
           el.inert = true;
         });
       fab.setAttribute('aria-expanded', 'true');
-      fab.setAttribute('aria-label', 'Close Cedar');
-      fab.setAttribute('title', 'Close Cedar');
+      fab.setAttribute('aria-label', 'Close Cedar AI');
+      fab.setAttribute('title', 'Close Cedar AI');
       setChatLoading(true);
       try {
         await ensureChat(panel);
-        // The visitor may have used the close button while Cedar was
+        // The visitor may have used the close button while Cedar AI was
         // loading. Do not focus a hidden panel when the import finishes.
         if (panel.hidden || !document.body.classList.contains('cedar-popped')) return;
         setChatLoading(false);
@@ -241,7 +241,7 @@ import CedarChat from './CedarChat.astro';
         }, 180);
         trackEvent('cedar.fab.open');
       } catch (error) {
-        console.error('Unable to start Cedar chat', error);
+        console.error('Unable to start Cedar AI chat', error);
         // Never leave the rest of the page inert behind an unresponsive
         // dialog. Closing gives the visitor a clear retry path.
         close();
@@ -263,8 +263,8 @@ import CedarChat from './CedarChat.astro';
           el.inert = false;
         });
       fab.setAttribute('aria-expanded', 'false');
-      fab.setAttribute('aria-label', 'Ask Cedar');
-      fab.setAttribute('title', 'Ask Cedar');
+      fab.setAttribute('aria-label', 'Ask Cedar AI');
+      fab.setAttribute('title', 'Ask Cedar AI');
       if (returnFocus) (fab as HTMLElement).focus({ preventScroll: true });
       trackEvent('cedar.fab.close');
     };
@@ -296,7 +296,7 @@ import CedarChat from './CedarChat.astro';
     panel.querySelector('[data-cedar-fab-close]')?.addEventListener('click', () => close());
 
     /* /cedar itself answers in its own inline chat, so the note would be
-       pointing at a second Cedar on a page that already has one. Matched
+       pointing at a second Cedar AI on a page that already has one. Matched
        exactly: `startsWith('/cedar')` also swallows /cedar-impact,
        /cedar-grove and /cedar-commons. */
     const onCedarPage = /^\/cedar\/?$/.test(window.location.pathname);
@@ -316,7 +316,7 @@ import CedarChat from './CedarChat.astro';
          than that) and at least a moment after load, so it arrives as the
          reader moves rather than with the first paint. At every width.
          It then stays, over whatever is behind it, until it is dismissed
-         or Cedar is opened: it no longer hides when it crosses a table or
+         or Cedar AI is opened: it no longer hides when it crosses a table or
          the footer. On a phone it waits while the consent banner, which
          owns the same corner, is up. */
       const PHONE = window.matchMedia('(max-width: 640px)');
@@ -355,7 +355,7 @@ import CedarChat from './CedarChat.astro';
       /* A page with nothing to scroll still gets its greeting. */
       window.setTimeout(tryShow, MIN_DELAY_MS);
 
-      /* Tapping or clicking the note opens Cedar, because a person who
+      /* Tapping or clicking the note opens Cedar AI, because a person who
          reaches for a message that says "I'm here to help" is asking. */
       nudge.addEventListener('click', (event) => {
         if ((event.target as HTMLElement).closest('#cedarNudgeDismiss')) return;
@@ -426,7 +426,7 @@ import CedarChat from './CedarChat.astro';
     bottom: calc(clamp(0.9rem, 2.2vw, 1.5rem) + env(safe-area-inset-bottom, 0px));
     z-index: 80;
     /* The Cedar Press pill (press.css `.cedar-widget__launcher`): status
-       dot, name, whose Cedar. Visible from the first frame and never
+       dot, name, whose Cedar AI. Visible from the first frame and never
        hidden again while the page is open. */
     display: inline-flex;
     align-items: center;
@@ -679,7 +679,7 @@ import CedarChat from './CedarChat.astro';
   :global(body.cedar-popped) .cedar-nudge {
     display: none;
   }
-  /* The note opens Cedar when clicked, so it reads as a target. The
+  /* The note opens Cedar AI when clicked, so it reads as a target. The
      dismiss control inside it keeps its own cursor and stops the click
      from reaching that handler. */
   .cedar-nudge {
@@ -754,7 +754,7 @@ import CedarChat from './CedarChat.astro';
       /* Above the site nav (z-index 100) and its menu overlay (99).
          At desktop widths the panel is a corner card and the nav sitting
          over it is harmless; full-screen, a fixed header painting over a
-         modal dialog hides Cedar's own title bar and, worse, the close
+         modal dialog hides Cedar AI's own title bar and, worse, the close
          button that is the only way back to the page. */
       z-index: 110;
     }

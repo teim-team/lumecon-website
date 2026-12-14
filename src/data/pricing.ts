@@ -16,9 +16,9 @@ import { GROVE_COLLECTIONS } from './groveCollections';
  * itself lives server-side in the product; see
  * docs/seed-tier-spec.md for the contract.
  *
- * What each thing is, because the three Cedar names are easy to blur:
+ * What each thing is, because the three Cedar AI names are easy to blur:
  *
- *   Cedar          the AI economic analyst. In every plan, including the
+ *   Cedar AI          the AI economic analyst. In every plan, including the
  *                  free account. It reads what you already have, tells
  *                  you what the data will support and where the gaps
  *                  are, learns how you work and offers interpretation,
@@ -72,7 +72,7 @@ export const SEED: Plan = {
   period: '/ year',
   audience: 'Evaluate Lumecon before paying.',
   tagline:
-    'Request free Seed access during the private beta. Once admitted, bring your documents, work with Cedar, build an analysis and see direct effects. Full results unlock on a paid plan.',
+    'Request free Seed access during the private beta. Once admitted, bring your documents, work with Cedar AI, build an analysis and see direct effects. Full results unlock on a paid plan.',
   users: '1 user',
   ctaLabel: 'Request Seed access',
   ctaHref: '/signup?tier=free',
@@ -87,7 +87,7 @@ export const PLANS: Plan[] = [
     period: '/ year',
     audience: 'For an individual analyst.',
     tagline:
-      'Cedar Impact in full, with Cedar, unlimited analyses and every supported U.S. geography.',
+      'Cedar Impact in full, with Cedar AI, unlimited analyses and every supported U.S. geography.',
     users: '1 user',
     ctaLabel: 'Request Sprout access',
     ctaHref: '/signup?tier=sprout',
@@ -115,7 +115,7 @@ export const PLANS: Plan[] = [
     period: '/ year',
     audience: 'For a whole organization.',
     tagline:
-      'Everything in Sapling, plus Cedar Grove, the evidence base for your organization’s economy, organizational context and Cedar calibration across the organization.',
+      'Everything in Sapling, plus Cedar Grove, the evidence base for your organization’s economy, organizational context and Cedar AI calibration across the organization.',
     users: 'Unlimited users in one organization',
     clientWork: true,
     ctaLabel: 'Request Tree access',
@@ -183,7 +183,7 @@ export const CEDAR_GROVE = {
    * The Lumecon collections a Grove carries: the fifteen Lumecon
    * collections, read from the registry in `groveCollections.ts`, which
    * names them as the Lumecon catalog does. A collection is added
-   * there when the Cedar workspace rules it ready; the note covers what
+   * there when the Cedar AI workspace rules it ready; the note covers what
    * arrives during a term.
    */
   proprietaryNote:
@@ -226,7 +226,7 @@ export const PLAN_TABLE_ROWS: PlanRow[] = [
     values: ['2009 to 2025, where the underlying data support it', 'Same', 'Same', 'Same'],
   },
   {
-    label: 'Cedar',
+    label: 'Cedar AI',
     values: [
       'Included',
       'Included',
@@ -302,7 +302,7 @@ export const PRICING_FAQ: PricingFaq[] = [
   {
     q: 'Can I actually try Lumecon before paying?',
     a: [
-      'Yes. Request Seed access during the private beta. When your place is ready, you can bring your documents, work with Cedar, build an analysis end to end and see direct effects on the real results page. Indirect, induced and total impact, and exports, unlock on a paid plan.',
+      'Yes. Request Seed access during the private beta. When your place is ready, you can bring your documents, work with Cedar AI, build an analysis end to end and see direct effects on the real results page. Indirect, induced and total impact, and exports, unlock on a paid plan.',
       'Access opens in waves. There is no credit card or obligation.',
     ],
   },
@@ -311,7 +311,7 @@ export const PRICING_FAQ: PricingFaq[] = [
     a: [
       'Yes, at two levels, and the only question is how many of you there are.',
       'Sapling is the consultancy that fits inside ten seats. Cedar Commons doubles as a client intake and project workspace: invite clients and collaborators to supply what an analysis needs, keep the project data together and manage the work in one place, and reassign the ten seats as engagements change.',
-      'Tree is the consultancy past ten. Seats are unlimited across the firm, and it adds Cedar calibration and Cedar Grove — the same license an institution takes.',
+      'Tree is the consultancy past ten. Seats are unlimited across the firm, and it adds Cedar AI calibration and Cedar Grove — the same license an institution takes.',
     ],
   },
   {
@@ -330,7 +330,7 @@ export const PRICING_FAQ: PricingFaq[] = [
   {
     q: 'Do you license Lumecon to universities, banks and CDFIs?',
     a: [
-      'Yes, and it is Tree — the same organization-wide license every other Tree customer takes, not a separate license type. A university, a bank, a CDFI or a public agency is past ten people before it begins, so counting seats is theoretical — Tree makes them unlimited across the organization and adds Cedar Grove and Cedar calibration.',
+      'Yes, and it is Tree — the same organization-wide license every other Tree customer takes, not a separate license type. A university, a bank, a CDFI or a public agency is past ten people before it begins, so counting seats is theoretical — Tree makes them unlimited across the organization and adds Cedar Grove and Cedar AI calibration.',
       'One group inside an organization is a different purchase from the organization itself. A single faculty member or analyst is a Sprout; a department, research group or lending team that needs shared projects is a Sapling. Tree is for when the license belongs to the organization rather than to the people currently using it.',
     ],
   },
