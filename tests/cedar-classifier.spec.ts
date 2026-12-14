@@ -205,7 +205,7 @@ test('cedar sends an off-topic question to the out-of-scope reply', async ({ pag
   const panel = await openCedar(page);
   const bubble = await ask(panel, 'who is the president of mexico');
   await expect(bubble).toContainText(
-    "I'm Cedar, Lumecon's AI economic analyst; on this site I'm best",
+    "I'm Cedar AI, Lumecon's AI economic analyst; on this site I'm best",
   );
 });
 
