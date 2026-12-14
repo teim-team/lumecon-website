@@ -72,8 +72,8 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     path: '/cedar',
-    label: 'Cedar',
-    question: 'What is Cedar, the AI economic analyst, and what does it do?',
+    label: 'Cedar AI',
+    question: 'What is Cedar AI, the AI economic analyst, and what does it do?',
     indexing: 'index',
   },
   {
