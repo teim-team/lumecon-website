@@ -382,28 +382,6 @@ const TEAM: Person[] = [
     currentAffiliations: ['Lira'],
   },
   {
-    slug: 'kaylyn-lee',
-    name: 'Kaylyn Lee',
-    initials: 'KL',
-    group: 'team',
-    title: 'Platform Lead',
-    email: 'kaylyn.lee@lumecon.ai',
-    linkedin: 'https://www.linkedin.com/in/kaylynlee',
-    photo: '/team/kaylyn-lee.webp',
-    education: ['BS, Computer Science, minor in Business, Cornell University'],
-    currentAffiliations: ['Lira'],
-    experience: [
-      'Builds the platform organizations use to scope, run and revisit analyses.',
-      'Also contributes to Lira, an AI wearable company.',
-    ],
-    summary:
-      "Leads development of the Lumecon platform experience. Holds a bachelor's in Computer Science, with a minor in Business, from Cornell University.",
-    bio: [
-      "Kaylyn Lee leads development of the Lumecon platform experience, helping turn the company's economic impact tools into an organized, usable, customer-facing product. She holds a bachelor's degree in Computer Science, with a minor in Business, from Cornell University.",
-    ],
-    alumniOf: ['Cornell University'],
-  },
-  {
     slug: 'brian-kim',
     name: 'Brian Kim',
     initials: 'BK',
