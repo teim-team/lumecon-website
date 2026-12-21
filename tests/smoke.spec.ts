@@ -1778,7 +1778,7 @@ test('team page picks a person and shows that person', async ({ page }) => {
   // than an error, so check they actually decoded. They are lazy, so the
   // page has to be scrolled before they are asked for.
   const faces = page.locator('[data-face]');
-  await expect(faces).toHaveCount(8);
+  await expect(faces).toHaveCount(7);
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   await expect
     .poll(() =>
@@ -1845,7 +1845,6 @@ test('team page picks a person and shows that person', async ({ page }) => {
     'laurel-wheeler': 'Principal Economist',
     'isabella-agnes': 'Principal Data Scientist',
     'francesca-agnes': 'Cedar Systems Lead',
-    'kaylyn-lee': 'Platform Lead',
     'brian-kim': 'Engineering Advisor',
     'vod-vilfort': 'Methodology Advisor',
     'havala-hanson': 'Data Governance Advisor',
@@ -1897,7 +1896,7 @@ test('team page picks a person and shows that person', async ({ page }) => {
   // current one the band jumped 276px at 1440 and 478px at 1100 the
   // moment a reader clicked away from the default.
   const bandHeights: number[] = [];
-  for (const slug of ['elijah-moreno', 'kaylyn-lee', 'brian-kim', 'laurel-wheeler']) {
+  for (const slug of ['elijah-moreno', 'isabella-agnes', 'brian-kim', 'laurel-wheeler']) {
     await page.locator(`[data-face="${slug}"]`).click();
     bandHeights.push(Math.round((await page.locator('.team-band').boundingBox())?.height ?? 0));
   }
@@ -1967,7 +1966,6 @@ test('team page picks a person and shows that person', async ({ page }) => {
     'laurel-wheeler': 'https://www.linkedin.com/in/laurel-wheeler',
     'isabella-agnes': 'https://www.linkedin.com/in/maria-isabella-agnes-741569b7',
     'francesca-agnes': 'https://www.linkedin.com/in/francesca-agnes-a8106722b',
-    'kaylyn-lee': 'https://www.linkedin.com/in/kaylynlee',
     'brian-kim': 'https://www.linkedin.com/in/brian-kim-1a543466',
     'vod-vilfort': null,
     'havala-hanson': 'https://www.linkedin.com/in/havala-hanson',
