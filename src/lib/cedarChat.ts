@@ -470,7 +470,7 @@ async function streamText(
 /* Example prompts the input placeholder cycles through while idle, so
    first-time visitors see the kinds of things Cedar can field. */
 const PLACEHOLDER_EXAMPLES = [
-  'Ask Cedar a question…',
+  'Ask Cedar AI a question…',
   'Try "how much does it cost?"',
   'Try "does this work for tribal nations?"',
   'Try "EPA grant"',

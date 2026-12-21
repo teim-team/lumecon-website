@@ -16,7 +16,7 @@ import '../styles/footer.css';
 
 // The audiences the retired per-domain entry points used to describe,
 // kept as a plain list for the Service JSON-LD. One platform, one
-// audience string; the Cedar products adapt to the organization type.
+// audience string; the Cedar AI products adapt to the organization type.
 const AUDIENCES = [
   'Municipalities, state agencies and public institutions',
   'Tribal governments and departments, federally and state-recognized tribes, intertribal organizations, tribal colleges, Native nonprofits, ANCs, NHOs, tribal enterprises, Native CDFIs, Native-entity federal contractors',
@@ -59,7 +59,7 @@ const jsonLd = [
     logo: `${site.url}/brand/lumecon-logo-mark-transparent.png`,
     image: `${site.url}/lumecon-og-image-1200x630.png`,
     description:
-      'Lumecon Inc. builds the intelligent economic analysis platform. Cedar Impact turns budgets, financial statements, payroll and program records into traceable economic impact analyses, with Cedar, the AI economic analyst, in every plan. Built by economists, engineers and researchers with experience at the Federal Reserve and leading universities. Private beta access is opening in waves.',
+      'Lumecon Inc. builds the intelligent economic analysis platform. Cedar Impact turns budgets, financial statements, payroll and program records into traceable economic impact analyses, with Cedar AI, the AI economic analyst, in every plan. Built by economists, engineers and researchers with experience at the Federal Reserve and leading universities. Private beta access is opening in waves.',
     email: site.email,
     slogan: site.tagline,
     naics: '541512',
@@ -119,7 +119,7 @@ const jsonLd = [
     },
   },
   // One platform, one Service, one product family. The audiences the old
-  // per-domain entry points described are served by the same Cedar
+  // per-domain entry points described are served by the same Cedar AI
   // products, which adapt to the organization type.
   {
     '@context': 'https://schema.org',
@@ -127,7 +127,7 @@ const jsonLd = [
     serviceType: 'Economic Analysis Software',
     name: 'Lumecon',
     description:
-      'The intelligent economic analysis platform. Lumecon offers the Cedar product family: Cedar Impact, where you run economic impact analysis; Cedar Commons, the shared project workspace; Cedar Grove, the living evidence base for your organization’s economy; and Cedar, the AI economic analyst, in every plan.',
+      'The intelligent economic analysis platform. Lumecon offers the Cedar product family: Cedar Impact, where you run economic impact analysis; Cedar Commons, the shared project workspace; Cedar Grove, the living evidence base for your organization’s economy; and Cedar AI, the AI economic analyst, in every plan.',
     url: site.url,
     provider: { '@type': 'Organization', name: site.legalName },
     areaServed: { '@type': 'Country', name: 'United States' },
@@ -146,7 +146,7 @@ const jsonLd = [
           name: 'Cedar Grove',
           description: 'The living evidence base for your organization’s economy',
         },
-        { '@type': 'Offer', name: 'Cedar', description: 'AI economic analyst, in every plan' },
+        { '@type': 'Offer', name: 'Cedar AI', description: 'AI economic analyst, in every plan' },
       ],
     },
   },
@@ -158,7 +158,7 @@ const jsonLd = [
       { '@type': 'ListItem', position: 2, name: 'Why Lumecon', item: `${site.url}/#why` },
       { '@type': 'ListItem', position: 3, name: 'The Lumecon edge', item: `${site.url}/#edge` },
       { '@type': 'ListItem', position: 4, name: 'Methodology', item: `${site.url}/methodology` },
-      { '@type': 'ListItem', position: 5, name: 'Cedar', item: `${site.url}/#cedar` },
+      { '@type': 'ListItem', position: 5, name: 'Cedar AI', item: `${site.url}/#cedar` },
       { '@type': 'ListItem', position: 6, name: 'Pricing', item: `${site.url}/pricing` },
       { '@type': 'ListItem', position: 7, name: 'Get started', item: `${site.url}/signup` },
     ],
@@ -171,7 +171,7 @@ const jsonLd = [
     name: 'Lumecon Inc.',
     alternateName: 'Lumecon',
     description:
-      'The official website of Lumecon Inc. and the authoritative source of information about the Lumecon platform, Cedar, pricing and methodology.',
+      'The official website of Lumecon Inc. and the authoritative source of information about the Lumecon platform, Cedar AI, pricing and methodology.',
     about: { '@id': `${site.url}#org` },
     publisher: { '@id': `${site.url}#org` },
     inLanguage: 'en-US',
@@ -185,7 +185,7 @@ const jsonLd = [
   canonical={site.url}
   ogTitle="Lumecon | The Intelligent Economic Analysis Platform"
   ogDescription="Lumecon is the intelligent economic analysis platform. Turn organizational records and public data into traceable economic impact analyses with Cedar Impact."
-  ogImageAlt="Lumecon economic impact analysis software, with Cedar in every plan."
+  ogImageAlt="Lumecon economic impact analysis software, with Cedar AI in every plan."
   bodyClass="home-page"
   jsonLd={jsonLd}
 >
