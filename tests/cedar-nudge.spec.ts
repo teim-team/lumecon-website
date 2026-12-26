@@ -18,7 +18,7 @@ test('the launcher is visible from the first frame, with the dot and no logo', a
   const fab = page.locator('#cedarFab');
   await expect(fab).toBeVisible();
   await expect(fab).toHaveAttribute('data-cedar-visibility', 'visible');
-  await expect(fab).toContainText('Ask Cedar');
+  await expect(fab).toContainText('Ask Cedar AI');
   await expect(fab).toContainText('Lumecon');
   await expect(fab.locator('img')).toHaveCount(0);
   await expect(fab.locator('.cedar-fab__dot')).toBeVisible();
@@ -52,7 +52,7 @@ test('the greeting rises on scroll at desktop width and persists until dismissed
   await expect(nudge).toBeHidden();
   await page.evaluate(() => window.scrollTo(0, window.innerHeight));
   await expect(nudge).toBeVisible({ timeout: 5000 });
-  await expect(nudge).toContainText("Hi, I'm Cedar.");
+  await expect(nudge).toContainText("Hi, I'm Cedar AI.");
   await expect(nudge).not.toContainText(/\p{Extended_Pictographic}/u);
 
   // It stays over whatever passes under it, down to the footer.

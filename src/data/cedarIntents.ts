@@ -1,7 +1,7 @@
 /**
- * Cedar chat intent bank.
+ * Cedar AI chat intent bank.
  *
- * The marketing-page Cedar is keyword-classified, not LLM-driven. Each
+ * The marketing-page Cedar AI is keyword-classified, not LLM-driven. Each
  * intent has:
  *   - id: stable identifier referenced by chip lists and the static FAQ
  *   - chip: optional starter-button label; null hides the intent from
@@ -9,7 +9,7 @@
  *   - triggers: lowercased phrases. A trigger matches when the user's
  *               (normalized, whitespace-padded) input contains it as a
  *               substring with word-boundary spaces around it.
- *   - answer: the scripted response Cedar will return
+ *   - answer: the scripted response Cedar AI will return
  *
  * Triggers should err on the side of more variations rather than fewer;
  * order within INTENTS matters as a tiebreaker (earlier wins on equal
@@ -25,7 +25,7 @@ export interface CedarIntent {
   answer: string;
   /** Optional deeper-dive answer surfaced when the user follows up
    *  with "tell me more" / "go deeper" while this intent was the last
-   *  topic. Keeps Cedar feeling context-aware without an LLM. */
+   *  topic. Keeps Cedar AI feeling context-aware without an LLM. */
   expanded?: string;
   /** Optional alternate phrasings of the answer. The runtime rotates
    *  through these on repeat hits so conversational filler (greeting,
@@ -49,7 +49,7 @@ export const INTENTS: CedarIntent[] = [
       'what is lumecon',
       'what is cedar impact',
       // The phrase customers actually search. Without it, the single most
-      // likely thing anyone types into Cedar scored zero and fell through to
+      // likely thing anyone types into Cedar AI scored zero and fell through to
       // the generic fallback. It lives on company_overview rather than on
       // explain_simple because someone typing it wants to know whether we do
       // this, not to have the concept explained to them.
@@ -90,9 +90,9 @@ export const INTENTS: CedarIntent[] = [
       'what this is',
     ],
     answer:
-      'Lumecon helps organizations turn budgets, payroll, program records and other source material into a structured economic impact analysis. Cedar helps organize the inputs, and the workflow presents key assumptions for review before results are finalized. The same analysis can support a council memo, grant narrative or board presentation.',
+      'Lumecon helps organizations turn budgets, payroll, program records and other source material into a structured economic impact analysis. Cedar AI helps organize the inputs, and the workflow presents key assumptions for review before results are finalized. The same analysis can support a council memo, grant narrative or board presentation.',
     expanded:
-      'Going deeper: Lumecon combines an established input-output model with a guided data and review workflow. Paid plans use flat annual pricing and include unlimited analyses across supported geographies. Cedar helps structure source material and surface assumptions, while your team reviews the inputs, makes the judgment calls and decides how to present the result.',
+      'Going deeper: Lumecon combines an established input-output model with a guided data and review workflow. Paid plans use flat annual pricing and include unlimited analyses across supported geographies. Cedar AI helps structure source material and surface assumptions, while your team reviews the inputs, makes the judgment calls and decides how to present the result.',
   },
   {
     id: 'mission',
@@ -142,12 +142,12 @@ export const INTENTS: CedarIntent[] = [
     answer:
       'Economic impact analysis has often required separate software, data preparation and consulting work. Lumecon brings those steps into one guided product with public, flat annual pricing and no per-analysis or per-geography charges on paid plans. Public economic data, cloud software and assisted document workflows make it practical for more organizations to build and update their own evidence.',
     expanded:
-      'Richer public data, accessible computing and better geographic tools can make the workflow easier to review and repeat. Lumecon uses those tools to organize inputs and support an established input-output model; Cedar assists with the work but does not replace economic judgment.',
+      'Richer public data, accessible computing and better geographic tools can make the workflow easier to review and repeat. Lumecon uses those tools to organize inputs and support an established input-output model; Cedar AI assists with the work but does not replace economic judgment.',
   },
   {
     id: 'cedar_naming',
     followUps: ['cedar_identity', 'cedar_grove', 'cedar_tiers'],
-    chip: 'Why is it called Cedar?',
+    chip: 'Why is it called Cedar AI?',
     triggers: [
       'why are you called cedar',
       'why is it called cedar',
@@ -162,12 +162,12 @@ export const INTENTS: CedarIntent[] = [
       'why is the ai called cedar',
     ],
     answer:
-      'Cedar is named for a durable, place-based symbol that fits Lumecon’s work with local economies and long-lived records. In the product, Cedar helps organize source material, propose inputs and flag questions for review; it does not replace the person who approves the analysis.',
+      'Cedar AI is named for a durable, place-based symbol that fits Lumecon’s work with local economies and long-lived records. In the product, Cedar AI helps organize source material, propose inputs and flag questions for review; it does not replace the person who approves the analysis.',
   },
   {
     id: 'cedar_identity',
     followUps: ['cedar_naming', 'company_overview', 'cedar_tiers'],
-    chip: 'What is Cedar?',
+    chip: 'What is Cedar AI?',
     triggers: [
       'what is cedar',
       'who are you',
@@ -198,7 +198,7 @@ export const INTENTS: CedarIntent[] = [
       'who r u',
       'who are u',
       'who u',
-      // Cedar's core capabilities in the words customers actually use.
+      // Cedar AI's core capabilities in the words customers actually use.
       'messy data',
       'messy files',
       'messy spreadsheets',
@@ -234,7 +234,7 @@ export const INTENTS: CedarIntent[] = [
       'upload audit',
     ],
     answer:
-      "I'm Cedar, Lumecon's AI economic analyst. Inside the platform I help process documents such as PDFs, spreadsheets and CSVs, structure inputs for the impact model, present key assumptions for review and assist with the write-up. The substance, approvals and local context come from you. Here on the site I'm a lighter version: ask me what Lumecon does, who it's for, what an analysis costs or how to reach the team.",
+      "I'm Cedar AI, Lumecon's AI economic analyst. Inside the platform I help process documents such as PDFs, spreadsheets and CSVs, structure inputs for the impact model, present key assumptions for review and assist with the write-up. The substance, approvals and local context come from you. Here on the site I'm a lighter version: ask me what Lumecon does, who it's for, what an analysis costs or how to reach the team.",
   },
   {
     id: 'audience',
@@ -412,9 +412,9 @@ export const INTENTS: CedarIntent[] = [
       'reports does it produce',
     ],
     answer:
-      'Paid plans export an Excel workbook, CSV tables and a printable summary. Seed shows direct effects on screen; exports and the indirect, induced and total results unlock on a paid plan. Cedar can suggest structure and help adapt an explanation for a funder, council, board or public meeting, while your team supplies the voice and local context. Who is the audience you need to reach?',
+      'Paid plans export an Excel workbook, CSV tables and a printable summary. Seed shows direct effects on screen; exports and the indirect, induced and total results unlock on a paid plan. Cedar AI can suggest structure and help adapt an explanation for a funder, council, board or public meeting, while your team supplies the voice and local context. Who is the audience you need to reach?',
     expanded:
-      'Paid deliverables include an Excel workbook, CSV tables and a printable summary; Seed shows direct effects on screen. Cedar can help brainstorm, tighten and present the narrative without changing the underlying results. The product is designed to connect headline figures to their source data and modeling assumptions so a reviewer can examine the basis for a result.',
+      'Paid deliverables include an Excel workbook, CSV tables and a printable summary; Seed shows direct effects on screen. Cedar AI can help brainstorm, tighten and present the narrative without changing the underlying results. The product is designed to connect headline figures to their source data and modeling assumptions so a reviewer can examine the basis for a result.',
   },
   {
     id: 'data_inputs',
@@ -459,9 +459,9 @@ export const INTENTS: CedarIntent[] = [
       'quickbooks',
     ],
     answer:
-      'Lumecon combines the administrative records you provide, such as budgets, payroll, program data and vendor spending, with selected federal sources including ACS, BEA regional accounts, LODES, QCEW and County Business Patterns. The sources used depend on the geography, year and analysis. Cedar helps organize records and flags ambiguous mappings for review. What does your data look like right now?',
+      'Lumecon combines the administrative records you provide, such as budgets, payroll, program data and vendor spending, with selected federal sources including ACS, BEA regional accounts, LODES, QCEW and County Business Patterns. The sources used depend on the geography, year and analysis. Cedar AI helps organize records and flags ambiguous mappings for review. What does your data look like right now?',
     expanded:
-      'More on data: you bring administrative records such as budgets, payroll, program rosters and vendor or contract spending in spreadsheets, PDFs or exports. Cedar helps map them to NAICS codes, geographies and time periods, flags ambiguous items for confirmation and connects them to the documented public sources used by the analysis. Scattered records are a normal starting point.',
+      'More on data: you bring administrative records such as budgets, payroll, program rosters and vendor or contract spending in spreadsheets, PDFs or exports. Cedar AI helps map them to NAICS codes, geographies and time periods, flags ambiguous items for confirmation and connects them to the documented public sources used by the analysis. Scattered records are a normal starting point.',
   },
   {
     id: 'multipliers',
@@ -531,9 +531,9 @@ export const INTENTS: CedarIntent[] = [
       'do i still need a consultant',
     ],
     answer:
-      'Lumecon is software your team runs, with support when you need it. Cedar helps organize source records and flag ambiguity, while Cedar Impact runs the economic model from reviewed inputs. Your team reviews assumptions and approves the analysis. The Lumecon team can help scope first-time or unusual projects. Who on your team would review the inputs and assumptions?',
+      'Lumecon is software your team runs, with support when you need it. Cedar AI helps organize source records and flag ambiguity, while Cedar Impact runs the economic model from reviewed inputs. Your team reviews assumptions and approves the analysis. The Lumecon team can help scope first-time or unusual projects. Who on your team would review the inputs and assumptions?',
     expanded:
-      'Lumecon is designed for recurring analysis inside your organization. Cedar can help structure source material, surface candidate inputs and explain the workflow, but it does not replace review. Cedar Impact performs the calculations from approved inputs. For a first analysis, an unusual data situation or a methodology-sensitive project, the Lumecon team can help your reviewer scope the work.',
+      'Lumecon is designed for recurring analysis inside your organization. Cedar AI can help structure source material, surface candidate inputs and explain the workflow, but it does not replace review. Cedar Impact performs the calculations from approved inputs. For a first analysis, an unusual data situation or a methodology-sensitive project, the Lumecon team can help your reviewer scope the work.',
   },
   {
     id: 'pricing',
@@ -622,7 +622,7 @@ export const INTENTS: CedarIntent[] = [
     answer:
       'Seed is the free private-beta plan, with access opening in waves. Paid plans are flat annual subscriptions: Sprout is $1,000 for one user, Sapling is $2,500 for up to 10 users and Tree is $7,500 for unlimited users in one organization. See the full comparison at /pricing, including what each plan unlocks.',
     expanded:
-      'More on what the plans include: Cedar and supported U.S. geographies are available across the plan family. Paid plans include unlimited projects and analyses. Sprout is for one user, Sapling adds Cedar Commons for up to 10 users, and Tree adds unlimited users within one organization, Cedar Grove and hands-on Cedar calibration. During private beta, request Seed access to build an analysis and view direct effects at no cost; indirect, induced and total impact and exports unlock on a paid plan.',
+      'More on what the plans include: Cedar AI and supported U.S. geographies are available across the plan family. Paid plans include unlimited projects and analyses. Sprout is for one user, Sapling adds Cedar Commons for up to 10 users, and Tree adds unlimited users within one organization, Cedar Grove and hands-on Cedar AI calibration. Request Seed access to build an analysis and view direct effects at no cost; indirect, induced and total impact and exports unlock on a paid plan.',
   },
   {
     id: 'payment_plans',
@@ -714,9 +714,9 @@ export const INTENTS: CedarIntent[] = [
       'run the analysis for us',
     ],
     answer:
-      'There is no add-on catalog to buy through: every plan includes Cedar and the supported U.S. geographies, and paid plans include unlimited projects and analyses. Cedar can suggest structure, draft starting points and edit with you, while the substance and local context come from your team. Lumecon does not sell finished analyses; Sapling and Tree permit client work if a consulting firm will run the engagement for you.',
+      'There is no add-on catalog to buy through: every plan includes Cedar AI and the supported U.S. geographies, and paid plans include unlimited projects and analyses. Cedar AI can suggest structure, draft starting points and edit with you, while the substance and local context come from your team. Lumecon does not sell finished analyses; Sapling and Tree permit client work if a consulting firm will run the engagement for you.',
     expanded:
-      'A consulting engagement combines data preparation, modeling, writing and design as a service. Lumecon puts data structuring, modeling and review tools inside the subscription, and Cedar can help with brainstorming, drafting and editing. Lumecon does not sell finished analyses; if your team wants an engagement handled end to end, a consulting firm using Lumecon may be the better fit.',
+      'A consulting engagement combines data preparation, modeling, writing and design as a service. Lumecon puts data structuring, modeling and review tools inside the subscription, and Cedar AI can help with brainstorming, drafting and editing. Lumecon does not sell finished analyses; if your team wants an engagement handled end to end, a consulting firm using Lumecon may be the better fit.',
   },
   {
     id: 'consultant_plan',
@@ -753,9 +753,9 @@ export const INTENTS: CedarIntent[] = [
       'for outside organizations',
     ],
     answer:
-      'Yes. Consultants can use the public plans, with client work permitted starting on Sapling at $2,500 a year. Sapling includes Cedar Commons, the shared project workspace, for up to 10 users; Tree adds unlimited organizational users, Cedar Grove and hands-on Cedar calibration. Your methodology, client relationships and deliverables remain your own, and Lumecon does not sell finished analyses.',
+      'Yes. Consultants can use the public plans, with client work permitted starting on Sapling at $2,500 a year. Sapling includes Cedar Commons, the shared project workspace, for up to 10 users; Tree adds unlimited organizational users, Cedar Grove and hands-on Cedar AI calibration. Your methodology, client relationships and deliverables remain your own, and Lumecon does not sell finished analyses.',
     expanded:
-      'For a small practice, Sapling provides shared projects, project notes, data collection and outside collaborators. Tree removes the organizational user limit and adds Cedar Grove plus hands-on Cedar calibration. White-label and higher-volume arrangements are not standard plan features; ask contact@lumecon.ai what is currently available.',
+      'For a small practice, Sapling provides shared projects, project notes, data collection and outside collaborators. Tree removes the organizational user limit and adds Cedar Grove plus hands-on Cedar AI calibration. White-label and higher-volume arrangements are not standard plan features; ask contact@lumecon.ai what is currently available.',
   },
   {
     id: 'demo',
@@ -812,9 +812,9 @@ export const INTENTS: CedarIntent[] = [
       'can i see it',
     ],
     answer:
-      'During private beta, request Seed access to build an analysis and view direct effects at no cost. For a guided walkthrough, use the contact form or email contact@lumecon.ai with who you are, the kind of impact you want to measure and any deadline you are working toward. What kind of impact are you hoping to measure?',
+      'Request Seed access to build an analysis and view direct effects at no cost. For a guided walkthrough, use the contact form or email contact@lumecon.ai with who you are, the kind of impact you want to measure and any deadline you are working toward. What kind of impact are you hoping to measure?',
     expanded:
-      'For a guided demo, tell us your geography and the kind of impact you want to show. We can walk through the product against a relevant scenario and explain how Cedar assists with documents, assumptions and the write-up. Seed access opens in waves during the private beta, so request access if you also want to evaluate the workflow yourself.',
+      'For a guided demo, tell us your geography and the kind of impact you want to show. We can walk through the product against a relevant scenario and explain how Cedar AI assists with documents, assumptions and the write-up. Request Seed access if you also want to evaluate the workflow yourself.',
   },
   {
     id: 'contact',
@@ -964,7 +964,7 @@ export const INTENTS: CedarIntent[] = [
     answer:
       'During private beta, integration and API support are deployment-specific. Lumecon supports guided uploads and organization-level workflows; contact the team to confirm the current integration, API and access options for your deployment.',
     expanded:
-      'A bit more detail: data comes in through guided uploads such as PDFs, spreadsheets and CSVs, and Cedar helps structure it against the sources used by the analysis. Access scales by plan: one user on Sprout, up to 10 on Sapling with Cedar Commons and unlimited users within one organization on Tree. Hosting, security, API and integration capabilities should be confirmed with the team for the deployment you are considering.',
+      'A bit more detail: data comes in through guided uploads such as PDFs, spreadsheets and CSVs, and Cedar AI helps structure it against the sources used by the analysis. Access scales by plan: one user on Sprout, up to 10 on Sapling with Cedar Commons and unlimited users within one organization on Tree. Hosting, security, API and integration capabilities should be confirmed with the team for the deployment you are considering.',
   },
   {
     id: 'security',
@@ -1045,9 +1045,9 @@ export const INTENTS: CedarIntent[] = [
       'stand up to our board',
     ],
     answer:
-      'Lumecon is designed to make review possible: it uses an established input-output framework, Cedar works from the analysis records and available source material, and the product presents key inputs and modeling assumptions with the result. Reviewers should still examine the data, scope and assumptions before relying on an estimate.',
+      'Lumecon is designed to make review possible: it uses an established input-output framework, Cedar AI works from the analysis records and available source material, and the product presents key inputs and modeling assumptions with the result. Reviewers should still examine the data, scope and assumptions before relying on an estimate.',
     expanded:
-      'A careful review starts with the analysis scope, source years, industry mappings and model assumptions. Lumecon is designed to present key inputs and assumptions with the result, and the public methodology explains the economic framework. Cedar can help explain that material, but its prose is not a substitute for reviewing the underlying data and model choices.',
+      'A careful review starts with the analysis scope, source years, industry mappings and model assumptions. Lumecon is designed to present key inputs and assumptions with the result, and the public methodology explains the economic framework. Cedar AI can help explain that material, but its prose is not a substitute for reviewing the underlying data and model choices.',
   },
   {
     id: 'calculate_now',
@@ -1109,7 +1109,7 @@ export const INTENTS: CedarIntent[] = [
       'why you',
     ],
     answer:
-      'Lumecon starts with established input-output methods and public economic data. Its differences are in the product around that foundation: public flat annual pricing, a guided workflow with Cedar, supported geographies that include reservations and trust lands, and a focus on traceable inputs and assumptions. Are you comparing us with a specific tool?',
+      'Lumecon starts with established input-output methods and public economic data. Its differences are in the product around that foundation: public flat annual pricing, a guided workflow with Cedar AI, supported geographies that include reservations and trust lands, and a focus on traceable inputs and assumptions. Are you comparing us with a specific tool?',
     expanded:
       'Concretely, Lumecon combines its input-output model with document intake, industry and geography mapping, assumption review, results and export workflows in one web product. Paid plans use flat annual pricing rather than per-analysis or per-geography charges. The public methodology explains the model and its data sources so you can compare the approach with another tool on specifics.',
   },
@@ -1422,7 +1422,7 @@ export const INTENTS: CedarIntent[] = [
       'no expertise',
     ],
     answer:
-      "Lumecon is designed for teams with or without an economist on staff. Cedar guides data intake, suggests mappings and presents key assumptions for review, while your team supplies the context and approves the inputs. Methodology-sensitive projects may still benefit from an economist's review, and the Lumecon team is available to help scope that need.",
+      "Lumecon is designed for teams with or without an economist on staff. Cedar AI guides data intake, suggests mappings and presents key assumptions for review, while your team supplies the context and approves the inputs. Methodology-sensitive projects may still benefit from an economist's review, and the Lumecon team is available to help scope that need.",
   },
   {
     id: 'state_agency_use',
@@ -1590,9 +1590,9 @@ export const INTENTS: CedarIntent[] = [
       'how all this work',
     ],
     answer:
-      'In Lumecon, you bring administrative records into the workspace, Cedar helps structure them, and your team reviews the proposed mappings and assumptions before running the model. Results and revisions stay with the project, and paid plans provide exports for further reporting. The workflow supports economic judgment without claiming to replace it.',
+      'In Lumecon, you bring administrative records into the workspace, Cedar AI helps structure them, and your team reviews the proposed mappings and assumptions before running the model. Results and revisions stay with the project, and paid plans provide exports for further reporting. The workflow supports economic judgment without claiming to replace it.',
     expanded:
-      'Bring records such as budgets, payroll, vendor lists and program data into the workspace, then review the suggested NAICS, geography and time-period mappings alongside the assumptions presented for the analysis. After the model runs, Cedar can help explain the results. Paid exports include an Excel workbook, CSV tables and a printable summary. Your team remains responsible for the context and judgment behind the analysis.',
+      'Bring records such as budgets, payroll, vendor lists and program data into the workspace, then review the suggested NAICS, geography and time-period mappings alongside the assumptions presented for the analysis. After the model runs, Cedar AI can help explain the results. Paid exports include an Excel workbook, CSV tables and a printable summary. Your team remains responsible for the context and judgment behind the analysis.',
   },
   {
     id: 'roi_lumecon',
@@ -1681,7 +1681,7 @@ export const INTENTS: CedarIntent[] = [
       'training',
     ],
     answer:
-      'Onboarding starts by scoping one first analysis, then uploading the records you already have, such as budgets, payroll, program records and vendor lists. Cedar guides the intake and presents key mappings and assumptions for review before the model runs. A few questions at lumecon.ai/start propose a starting scope and the short list of records it needs, which is the fastest way to see whether you can begin now.',
+      'Onboarding starts by scoping one first analysis, then uploading the records you already have, such as budgets, payroll, program records and vendor lists. Cedar AI guides the intake and presents key mappings and assumptions for review before the model runs. A few questions at lumecon.ai/start propose a starting scope and the short list of records it needs, which is the fastest way to see whether you can begin now.',
     expanded:
       'A typical onboarding covers the analysis scope, source records, proposed mappings and assumptions before the first run. The team can support the initial analysis, and later revisions reuse the saved project rather than starting from a blank file. Ask for a timing estimate based on your data and deadline.',
   },
@@ -1841,12 +1841,12 @@ export const INTENTS: CedarIntent[] = [
       'data lake',
     ],
     answer:
-      "Cedar Grove is the living evidence base for your organization's economy: maintained public data, Lumecon collections and the records your organization governs, with every finding connected to its source, geography, method, vintage and limits. It is licensed separately for $2,500 a year per organization with unlimited teammates and is included with Tree. Tree also includes hands-on Cedar calibration to your organization's terminology and workflows. Details at lumecon.ai/cedar-grove.",
+      "Cedar Grove is the living evidence base for your organization's economy: maintained public data, Lumecon collections and the records your organization governs, with every finding connected to its source, geography, method, vintage and limits. It is licensed separately for $2,500 a year per organization with unlimited teammates and is included with Tree. Tree also includes hands-on Cedar AI calibration to your organization's terminology and workflows. Details at lumecon.ai/cedar-grove.",
   },
   {
     id: 'ai_vs_chatgpt',
     followUps: ['cedar_identity', 'accuracy', 'cedar_tiers'],
-    chip: 'Is Cedar just ChatGPT?',
+    chip: 'Is Cedar AI just ChatGPT?',
     triggers: [
       'just chatgpt',
       'is this chatgpt',
@@ -1864,9 +1864,9 @@ export const INTENTS: CedarIntent[] = [
       'is cedar generative',
     ],
     answer:
-      'Cedar is Lumecon’s AI economic analyst, not the economic model itself. It helps organize records, suggest mappings, present assumptions and draft explanations. Calculated impact figures come from the input-output model rather than a chatbot response, and users review the inputs and assumptions before finalizing an analysis.',
+      'Cedar AI is Lumecon’s AI economic analyst, not the economic model itself. It helps organize records, suggest mappings, present assumptions and draft explanations. Calculated impact figures come from the input-output model rather than a chatbot response, and users review the inputs and assumptions before finalizing an analysis.',
     expanded:
-      "Like any generative AI system, Cedar can be wrong. It is designed to work from the analysis context and available reference material, flag ambiguous items for review and keep generated prose separate from the model's calculated results. Users remain responsible for confirming mappings, assumptions and final language.",
+      "Like any generative AI system, Cedar AI can be wrong. It is designed to work from the analysis context and available reference material, flag ambiguous items for review and keep generated prose separate from the model's calculated results. Users remain responsible for confirming mappings, assumptions and final language.",
   },
   {
     id: 'sectors_industries',
@@ -1887,7 +1887,7 @@ export const INTENTS: CedarIntent[] = [
       'which industries',
     ],
     answer:
-      'Lumecon works across the two-digit NAICS sectors shown on the industry-sectors page, including construction, healthcare, manufacturing, retail, education, agriculture, tourism, energy and public administration. Cedar suggests industry mappings and flags ambiguous records for review.',
+      'Lumecon works across the two-digit NAICS sectors shown on the industry-sectors page, including construction, healthcare, manufacturing, retail, education, agriculture, tourism, energy and public administration. Cedar AI suggests industry mappings and flags ambiguous records for review.',
   },
   {
     id: 'examples',
@@ -1917,7 +1917,7 @@ export const INTENTS: CedarIntent[] = [
       'live example',
     ],
     answer:
-      'During private beta, request Seed access to bring your documents, build an analysis and view direct effects at no cost. Full results unlock on a paid plan. For a walkthrough using a scenario close to your use case, contact the team.',
+      'Request Seed access to bring your documents, build an analysis and view direct effects at no cost. Full results unlock on a paid plan. For a walkthrough using a scenario close to your use case, contact the team.',
     expanded:
       'The website examples are fictional, illustrative scenarios rather than customer results. They show the shape of direct, indirect, induced and total results, but they are not a substitute for running the model with your records and geography. Ask the team for a guided walkthrough if you want to discuss a comparable scenario.',
   },
@@ -2065,7 +2065,7 @@ export const INTENTS: CedarIntent[] = [
     answer:
       'A nonprofit, community development financial institution or mission-driven organization can use Lumecon to estimate the economic activity associated with a program, grant portfolio, lending portfolio or vendor spending. The results can support a board, funder or donor narrative without substituting for outcome measurement or causal evaluation. Is this for a program, grant or donor report?',
     expanded:
-      'Bring program budgets, grant disbursements, loan portfolios or vendor spending, and Cedar can help suggest how those records map to industries and geographies for your review. Lumecon estimates economic activity; it does not complete CDFI Fund filings, measure every program outcome or guarantee that a reviewer will accept the result.',
+      'Bring program budgets, grant disbursements, loan portfolios or vendor spending, and Cedar AI can help suggest how those records map to industries and geographies for your review. Lumecon estimates economic activity; it does not complete CDFI Fund filings, measure every program outcome or guarantee that a reviewer will accept the result.',
   },
   {
     id: 'global_platform',
@@ -2622,7 +2622,7 @@ export const INTENTS: CedarIntent[] = [
       'loans deployed',
     ],
     answer:
-      'A CDFI can use Lumecon to estimate the jobs, labor income and business activity associated with lending in a supported geography. You bring portfolio or deployment data, and Cedar can help suggest industry and geography mappings for review. The result is an economic impact estimate, not a measure of every borrower outcome. Want to discuss a portfolio like yours?',
+      'A CDFI can use Lumecon to estimate the jobs, labor income and business activity associated with lending in a supported geography. You bring portfolio or deployment data, and Cedar AI can help suggest industry and geography mappings for review. The result is an economic impact estimate, not a measure of every borrower outcome. Want to discuss a portfolio like yours?',
   },
   {
     id: 'compliance_frameworks',
@@ -2657,7 +2657,7 @@ export const INTENTS: CedarIntent[] = [
       'advisory services impact',
     ],
     answer:
-      'Documented spending for a technical-assistance or small-business support program may be included in an economic impact analysis. Cedar can help suggest how expenditure records map to industries and geographies for review. Outcomes enabled by the assistance, such as later business growth, need separate evidence and should not be assumed from program spending alone.',
+      'Documented spending for a technical-assistance or small-business support program may be included in an economic impact analysis. Cedar AI can help suggest how expenditure records map to industries and geographies for review. Outcomes enabled by the assistance, such as later business growth, need separate evidence and should not be assumed from program spending alone.',
   },
   {
     id: 'underserved_geo',
@@ -2702,7 +2702,7 @@ export const INTENTS: CedarIntent[] = [
       'across clients',
     ],
     answer:
-      'Consulting firms and independent professionals can run client work starting with Sapling. Sapling includes Cedar Commons, the shared project workspace, for up to 10 users; Tree adds unlimited organizational users, Cedar Grove and hands-on Cedar calibration. White-label and higher-volume arrangements are not standard public-plan features, so ask contact@lumecon.ai what is currently available.',
+      'Consulting firms and independent professionals can run client work starting with Sapling. Sapling includes Cedar Commons, the shared project workspace, for up to 10 users; Tree adds unlimited organizational users, Cedar Grove and hands-on Cedar AI calibration. White-label and higher-volume arrangements are not standard public-plan features, so ask contact@lumecon.ai what is currently available.',
     expanded:
       'Sapling and Tree permit analysis work for outside clients. Cedar Commons provides shared projects, project notes, data collection and outside collaborators, while your firm remains responsible for its methodology, writing and client deliverables. Ask the team before promising white-label delivery or another workflow not listed on the pricing page.',
   },
@@ -3168,7 +3168,7 @@ export const INTENTS: CedarIntent[] = [
       'how many of you are there',
     ],
     answer:
-      'Lumecon is a small team and does not publish a headcount, but everyone working on the product is named on the team page with their background and their work. It was founded by Elijah Moreno, who is the CEO and an enrolled member of the Coastal Band of the Chumash Nation. The broader team leads economics, the platform, the input-output models, Cedar and data governance, with backgrounds spanning the Federal Reserve system and Cornell, Dartmouth, MIT, Yale, Brown, Duke and Oxford. Every one of them is at lumecon.ai/team, with their degrees and where they have worked. Want an introduction? contact@lumecon.ai reaches them directly.',
+      'Lumecon is a small team and does not publish a headcount, but the team page introduces our team and advisors. It was founded by Elijah Moreno, who is the CEO and an enrolled member of the Coastal Band of the Chumash Nation. The broader team leads economics, the platform, the input-output models, Cedar AI and data governance, with backgrounds spanning the Federal Reserve system and Cornell, Dartmouth, MIT, Yale, Brown, Duke and Oxford. Every one of them is at lumecon.ai/team, with their degrees and where they have worked. Want an introduction? contact@lumecon.ai reaches them directly.',
   },
   {
     id: 'press_media',
@@ -3191,11 +3191,11 @@ export const INTENTS: CedarIntent[] = [
       'For a story, the fastest route is the contact form or contact@lumecon.ai with your outlet, your deadline and what you are working on and a person will get back to you. For background, the methodology page explains how an analysis is built.',
   },
 
-  /* --- Upsell: free vs paid Cedar (the one new chip) --- */
+  /* --- Upsell: free vs paid Cedar AI (the one new chip) --- */
   {
     id: 'cedar_tiers',
     followUps: ['pricing', 'cedar_grove', 'demo'],
-    chip: 'Free vs paid Cedar?',
+    chip: 'Free vs paid Cedar AI?',
     triggers: [
       'free vs paid',
       'free version',
@@ -3231,9 +3231,9 @@ export const INTENTS: CedarIntent[] = [
       'cost of cedar',
     ],
     answer:
-      "I'm Cedar, Lumecon's AI economic analyst; here on the site you get a lightweight version of me. I answer questions about Lumecon, its methodology, pricing and how to reach the team. Inside the platform, Cedar helps process documents, suggest model mappings, support setup and interpretation and assist with the write-up, while the substance and local context come from you. Cedar is included across the plan family. During private beta, request Seed access to build an analysis and view direct effects at no cost; full results unlock on a paid plan. Want the pricing page or the access request?",
+      "I'm Cedar AI, Lumecon's AI economic analyst; here on the site you get a lightweight version of me. I answer questions about Lumecon, its methodology, pricing and how to reach the team. Inside the platform, Cedar AI helps process documents, suggest model mappings, support setup and interpretation and assist with the write-up, while the substance and local context come from you. Cedar AI is included across the plan family. Request Seed access to build an analysis and view direct effects at no cost; full results unlock on a paid plan. Want the pricing page or the access request?",
     expanded:
-      'More on the split: on this site Cedar is a free, lightweight version that does not connect to customer product data. Inside the product, Cedar works with records such as budgets, financial statements, payroll and program data, suggests industry and geography mappings, presents key assumptions for review and helps shape an explanation while you supply the local context. Cedar is included across the plan family. Tree adds Cedar Grove and hands-on calibration to organizational terminology and workflows. The pricing page lays out the plans.',
+      'More on the split: on this site Cedar AI is a free, lightweight version that does not connect to customer product data. Inside the product, Cedar AI works with records such as budgets, financial statements, payroll and program data, suggests industry and geography mappings, presents key assumptions for review and helps shape an explanation while you supply the local context. Cedar AI is included across the plan family. Tree adds Cedar Grove and hands-on calibration to organizational terminology and workflows. The pricing page lays out the plans.',
   },
 
   {
@@ -3479,14 +3479,14 @@ export const INTENTS: CedarIntent[] = [
       'how economies actually work',
     ],
     answer:
-      'Lumecon impact calculations use established input-output methods. Cedar and the product workflow help structure data, document inputs and support interpretation; they do not turn an input-output result into a causal estimate. When a question requires causal inference, forecasting, benefit-cost analysis or another method, that should be identified and handled separately.',
+      'Lumecon impact calculations use established input-output methods. Cedar AI and the product workflow help structure data, document inputs and support interpretation; they do not turn an input-output result into a causal estimate. When a question requires causal inference, forecasting, benefit-cost analysis or another method, that should be identified and handled separately.',
     expanded:
-      'Input-output analysis traces how industries depend on one another through purchases and spending. It remains useful for estimating direct, indirect and induced activity under stated assumptions, but it does not answer every economic question. Lumecon keeps the calculation method separate from Cedar, which assists with intake, review and explanation.',
+      'Input-output analysis traces how industries depend on one another through purchases and spending. It remains useful for estimating direct, indirect and induced activity under stated assumptions, but it does not answer every economic question. Lumecon keeps the calculation method separate from Cedar AI, which assists with intake, review and explanation.',
   },
   {
     id: 'cedar_thought_partner',
     followUps: ['reports_outputs', 'cedar_tiers', 'demo'],
-    chip: 'Does Cedar write my report?',
+    chip: 'Does Cedar AI write my report?',
     triggers: [
       'does cedar write',
       'can cedar write',
@@ -3511,7 +3511,7 @@ export const INTENTS: CedarIntent[] = [
       'bounce ideas',
     ],
     answer:
-      'Cedar is a thought partner, not a ghostwriter. It can help brainstorm structure, draft starting points and suggest edits, but your team supplies the program context, voice and final approval. Cedar assists with the explanation without replacing judgment or inventing the substance.',
+      'Cedar AI is a thought partner, not a ghostwriter. It can help brainstorm structure, draft starting points and suggest edits, but your team supplies the program context, voice and final approval. Cedar AI assists with the explanation without replacing judgment or inventing the substance.',
   },
   {
     id: 'what_is_rag',
@@ -3530,7 +3530,7 @@ export const INTENTS: CedarIntent[] = [
       'what is rag based',
     ],
     answer:
-      "Retrieval-augmented generation, or RAG, gives an AI system relevant reference material before it drafts an answer. It can improve grounding, but it does not guarantee correctness. Cedar's generated output still requires review, and calculated impact figures come from the economic model rather than from RAG.",
+      "Retrieval-augmented generation, or RAG, gives an AI system relevant reference material before it drafts an answer. It can improve grounding, but it does not guarantee correctness. Cedar AI's generated output still requires review, and calculated impact figures come from the economic model rather than from RAG.",
   },
   {
     id: 'what_is_chatbot',
@@ -3548,7 +3548,7 @@ export const INTENTS: CedarIntent[] = [
       'what is a chat bot',
     ],
     answer:
-      'A chatbot is a program you talk to in plain language. Generative systems can sound confident while being wrong, so their output still needs review. This site uses a lightweight Cedar focused on Lumecon topics. Inside the product, Cedar assists with intake, mapping review, interpretation and explanation; calculated impact figures come from the economic model, not from a chat response.',
+      'A chatbot is a program you talk to in plain language. Generative systems can sound confident while being wrong, so their output still needs review. This site uses a lightweight Cedar AI focused on Lumecon topics. Inside the product, Cedar AI assists with intake, mapping review, interpretation and explanation; calculated impact figures come from the economic model, not from a chat response.',
   },
   {
     id: 'guarantees',
@@ -3608,7 +3608,7 @@ export const INTENTS: CedarIntent[] = [
       'screw this',
     ],
     answer:
-      "I'm Cedar, Lumecon's AI economic analyst, and I want to keep this respectful and helpful. If you're going through something serious, please reach out to someone who can help directly. For anything about Lumecon, I'm here, or the team reads everything sent to contact@lumecon.ai.",
+      "I'm Cedar AI, Lumecon's AI economic analyst, and I want to keep this respectful and helpful. If you're going through something serious, please reach out to someone who can help directly. For anything about Lumecon, I'm here, or the team reads everything sent to contact@lumecon.ai.",
   },
   {
     id: 'rude',
@@ -3652,7 +3652,7 @@ export const INTENTS: CedarIntent[] = [
       'how is everything',
     ],
     answer:
-      "Doing well, thanks for asking. I'm Cedar, and I'm at my best helping you get to know Lumecon. Want the quick version of what it does, who it's for (tribal nations, governments, foundations) or to watch a live impact analysis run?",
+      "Doing well, thanks for asking. I'm Cedar AI, and I'm at my best helping you get to know Lumecon. Want the quick version of what it does, who it's for (tribal nations, governments, foundations) or to watch a live impact analysis run?",
     variants: [
       "I'm well, thanks. More usefully: I can explain what Lumecon does, what it costs or how an analysis runs. What would help?",
       "Doing fine, thank you. If you're browsing, you can review pricing or request Seed access to evaluate the platform during private beta.",
@@ -3684,7 +3684,7 @@ export const INTENTS: CedarIntent[] = [
       'wsg',
     ],
     answer:
-      "Hey, I'm Cedar, Lumecon's AI economic analyst. On the site I can answer questions about what Lumecon does, who it's for, how the math works, what an analysis costs or how to reach the team. What brings you in today?",
+      "Hey, I'm Cedar AI, Lumecon's AI economic analyst. On the site I can answer questions about what Lumecon does, who it's for, how the math works, what an analysis costs or how to reach the team. What brings you in today?",
     variants: [
       'Hi again. Where should we take it: pricing, methodology, geographies or a demo?',
       "Still here. Ask me anything about Lumecon, or describe what you're working on and I'll point you somewhere useful.",
@@ -3695,7 +3695,7 @@ export const INTENTS: CedarIntent[] = [
 
 // Catch-all responses for input that doesn't match any intent above.
 export const OUT_OF_SCOPE_ANSWER =
-  "I'm Cedar, Lumecon's AI economic analyst; on this site I'm best at answering questions about Lumecon, economic impact reporting and how to connect with the team. Try asking me what Lumecon does, who the platform is for or how economic impact analysis works.";
+  "I'm Cedar AI, Lumecon's AI economic analyst; on this site I'm best at answering questions about Lumecon, economic impact reporting and how to connect with the team. Try asking me what Lumecon does, who the platform is for or how economic impact analysis works.";
 
 export const FALLBACK_ANSWER =
   'Let me point you the right way. I\'m focused on Lumecon itself, so I\'m sharpest on what Lumecon does and who it\'s for (tribal nations, cities and counties, state agencies, foundations, universities, nonprofits), how an analysis works and how the math holds up, grants and federal funding (EDA, HUD, DOT, EPA, USDA and more), pricing, geographies, jobs or how to reach the team. Try a word or two like "pricing," "tribal," "EPA grant," "jobs," or "demo," or email contact@lumecon.ai for anything specific.';
@@ -3723,7 +3723,7 @@ export const OUT_OF_SCOPE_TRIGGERS = [
 /* The first five are rendered; the rest sit behind "See more options".
    Order is therefore a real decision, not a list: these five are the
    questions a first-time visitor actually opens with, and they have to
-   fit a phone, where Cedar now takes the whole screen. The product
+   fit a phone, where Cedar AI now takes the whole screen. The product
    pages follow in the extras, each one reachable by name. */
 export const CHIP_IDS = [
   'company_overview',

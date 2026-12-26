@@ -1,6 +1,6 @@
 ---
 /**
- * Shared Cedar chat surface — the `.cedar-chat` panel (identity header,
+ * Shared Cedar AI chat surface — the `.cedar-chat` panel (identity header,
  * scrolling transcript with the welcome bubble + starter prompts, and
  * the input form). Rendered by both the floating CedarFAB and the
  * inline panel on /cedar so the two surfaces can't drift.
@@ -19,7 +19,7 @@ const chips = CHIP_IDS.map((id) => INTENTS.find((i) => i.id === id)).filter(
 
 <div class="cedar-chat">
   {
-    /* Header matches the in-app Ask Cedar panel: teal band, status dot,
+    /* Header matches the in-app Ask Cedar AI panel: teal band, status dot,
        uppercase title and a context line, so the site chat and the
        product chat read as the same surface. */
   }
@@ -27,7 +27,7 @@ const chips = CHIP_IDS.map((id) => INTENTS.find((i) => i.id === id)).filter(
     <div class="cedar-chat__heading">
       <div class="cedar-chat__title-row">
         <span class="cedar-chat__status-dot" aria-hidden="true"></span>
-        <span class="cedar-chat__title">Ask Cedar</span>
+        <span class="cedar-chat__title">Ask Cedar AI</span>
         <span class="visually-hidden">Online</span>
       </div>
       <div class="cedar-chat__context">Lumecon site · Questions about Lumecon</div>
@@ -38,7 +38,7 @@ const chips = CHIP_IDS.map((id) => INTENTS.find((i) => i.id === id)).filter(
     data-cedar-transcript
     role="log"
     aria-live="polite"
-    aria-label="Cedar conversation"
+    aria-label="Cedar AI conversation"
   >
     <div class="cedar-msg cedar-msg--bot">
       <span class="cedar-msg__avatar" aria-hidden="true">
@@ -46,7 +46,7 @@ const chips = CHIP_IDS.map((id) => INTENTS.find((i) => i.id === id)).filter(
       </span>
       <div class="cedar-msg__bubble cedar-msg__bubble--welcome">
         <p class="cedar-msg__line">
-          Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+          Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
         </p>
       </div>
     </div>
@@ -74,13 +74,13 @@ const chips = CHIP_IDS.map((id) => INTENTS.find((i) => i.id === id)).filter(
   </div>
   <form class="cedar-chat__form" data-cedar-form autocomplete="off">
     <label class="cedar-chat__inputwrap">
-      <span class="visually-hidden">Ask Cedar</span>
+      <span class="visually-hidden">Ask Cedar AI</span>
       <input
         data-cedar-input
         class="cedar-chat__input"
         type="text"
         name="q"
-        placeholder="Ask Cedar a question..."
+        placeholder="Ask Cedar AI a question..."
         maxlength="280"
         autocomplete="off"
         autocorrect="off"
@@ -88,7 +88,7 @@ const chips = CHIP_IDS.map((id) => INTENTS.find((i) => i.id === id)).filter(
         spellcheck="true"
         enterkeyhint="send"
         inputmode="text"
-        aria-label="Ask Cedar a question"
+        aria-label="Ask Cedar AI a question"
       />
     </label>
     <button class="cedar-chat__send" type="submit" aria-label="Send">
@@ -103,7 +103,7 @@ const chips = CHIP_IDS.map((id) => INTENTS.find((i) => i.id === id)).filter(
     </button>
   </form>
   <p class="cedar-chat__disclaimer">
-    Cedar can make mistakes. Verify important details against linked pages or with our team. This
+    Cedar AI can make mistakes. Verify important details against linked pages or with our team. This
     site chat does not run analyses.
   </p>
 </div>

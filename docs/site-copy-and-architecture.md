@@ -23,30 +23,30 @@ House rules the copy must keep: no ampersands in visible copy; "analysis" not "s
 
 | Page | Words | Title | Meta description length |
 |---|---:|---|---:|
-| `/` | 833 | Lumecon \| The Intelligent Economic Analysis Platform | 157 |
-| `/why-lumecon` | 1236 | Why Lumecon \| Lumecon | 239 |
-| `/pricing` | 1505 | Pricing \| Lumecon | 155 |
-| `/cedar` | 498 | Cedar, the AI economic analyst \| Lumecon | 151 |
-| `/cedar-commons` | 724 | Cedar Commons, the shared project workspace \| Lumecon | 237 |
-| `/cedar-grove` | 965 | Cedar Grove, the living evidence base for your organization’s economy \| Lumecon | 140 |
-| `/methodology` | 2785 | Methodology \| Lumecon | 167 |
-| `/start` | 1471 | Plan your first analysis \| Lumecon | 165 |
-| `/naics` | 666 | Industry sectors \| Lumecon | 146 |
-| `/glossary` | 557 | Glossary \| Lumecon | 142 |
-| `/team` | 375 | Team \| Lumecon | 115 |
-| `/security` | 443 | Security \| Lumecon | 118 |
-| `/ai-and-data-use` | 614 | AI and Data Use \| Lumecon | 133 |
-| `/contact` | 307 | Contact \| Lumecon | 145 |
-| `/accessibility` | 392 | Accessibility \| Lumecon | 141 |
-| `/privacy` | 677 | Privacy Policy \| Lumecon | 99 |
-| `/terms` | 1045 | Terms of Service \| Lumecon | 146 |
+| `/` | 841 | Lumecon \| The Intelligent Economic Analysis Platform | 157 |
+| `/why-lumecon` | 1238 | Why Lumecon \| Lumecon | 239 |
+| `/pricing` | 1516 | Pricing \| Lumecon | 158 |
+| `/cedar` | 515 | Cedar AI, the AI economic analyst \| Lumecon | 154 |
+| `/cedar-commons` | 726 | Cedar Commons, the shared project workspace \| Lumecon | 237 |
+| `/cedar-grove` | 967 | Cedar Grove, the living evidence base for your organization’s economy \| Lumecon | 140 |
+| `/methodology` | 2787 | Methodology \| Lumecon | 167 |
+| `/start` | 1473 | Plan your first analysis \| Lumecon | 165 |
+| `/naics` | 668 | Industry sectors \| Lumecon | 146 |
+| `/glossary` | 559 | Glossary \| Lumecon | 142 |
+| `/team` | 377 | Team \| Lumecon | 115 |
+| `/security` | 445 | Security \| Lumecon | 118 |
+| `/ai-and-data-use` | 616 | AI and Data Use \| Lumecon | 133 |
+| `/contact` | 309 | Contact \| Lumecon | 145 |
+| `/accessibility` | 394 | Accessibility \| Lumecon | 141 |
+| `/privacy` | 679 | Privacy Policy \| Lumecon | 99 |
+| `/terms` | 1047 | Terms of Service \| Lumecon | 146 |
 | `/signup` | 248 | Request beta access \| Lumecon | 118 |
 | `/login` | 117 | Log in \| Lumecon | 31 |
-| `/choose-plan` | 233 | Choose your plan \| Lumecon | 103 |
-| `/checkout` | 212 | Checkout \| Lumecon | 81 |
+| `/choose-plan` | 236 | Choose your plan \| Lumecon | 103 |
+| `/checkout` | 213 | Checkout \| Lumecon | 81 |
 | `/welcome` | 61 | Welcome to Lumecon | 32 |
-| `/404` | 103 | Page Not Found \| Lumecon | 141 |
-| **Total** | **16067** | | |
+| `/404` | 105 | Page Not Found \| Lumecon | 141 |
+| **Total** | **16137** | | |
 
 ## Crawler metadata audit
 
@@ -65,12 +65,12 @@ This checks canonical consistency, sitemap membership, robots directives, Open G
 - **Meta description** (157 chars): Lumecon is the intelligent economic analysis platform. Turn organizational records and public data into traceable economic impact analyses with Cedar Impact.
 - **og:description:** Lumecon is the intelligent economic analysis platform. Turn organizational records and public data into traceable economic impact analyses with Cedar Impact.
 - **og:image:** https://lumecon.ai/lumecon-og-image-1200x630.png
-- **og:image alt:** Lumecon economic impact analysis software, with Cedar in every plan.
+- **og:image alt:** Lumecon economic impact analysis software, with Cedar AI in every plan.
 - **Twitter card:** summary_large_image
 - **Canonical:** https://lumecon.ai/
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, Service, BreadcrumbList
-- **Visible words:** 833
+- **Visible words:** 841
 
 ### Architecture (heading outline)
 
@@ -109,7 +109,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -124,7 +124,7 @@ THE INTELLIGENT ECONOMIC ANALYSIS PLATFORM
 
 **H1: Economic analysis that holds up.**
 
-Lumecon brings your organization’s records, trusted public data and a regional economic model into one reviewable workflow. Cedar structures the inputs and flags uncertainty; you approve the assumptions, Cedar Impact calculates the results and every estimate keeps its source trail.
+Lumecon brings your organization’s records, trusted public data and a regional economic model into one reviewable workflow. Cedar AI structures the inputs and flags uncertainty; you approve the assumptions, Cedar Impact calculates the results and every estimate keeps its source trail.
 
 - _link:_ [Request free access →](/signup?tier=free)
 - _link:_ [See plans and pricing →](/pricing)
@@ -215,12 +215,12 @@ UNLIMITED ANALYSES
 Update budgets, compare scenarios and return to prior analyses without starting the process again.
 
 - _image alt:_ (no alt)
-CEDAR
+CEDAR AI
 
 
 **H3: Review inputs before they run**
 
-Cedar organizes documents, proposes mappings and flags unresolved questions before values enter the model. Meet Cedar.
+Cedar AI organizes documents, proposes mappings and flags unresolved questions before values enter the model. Meet Cedar AI.
 
 - _image alt:_ (no alt)
 ORGANIZATIONAL CONTEXT
@@ -297,7 +297,7 @@ Lumecon combines established economic methods, current public data and a reviewa
 - _link:_ [Read the methodology →](/methodology)
 - _link:_ [METHOD Regionalized methods with documented assumptions Input-output relationships are regionalized to the geography being analyzed, with direct, indirect and induced effects kept distinct. Examine the model →](/methodology#m-core)
 - _link:_ [EVIDENCE Sources and vintages stay visible Federal economic data provides the foundation, with higher-frequency indicators used only where they add relevant information. Review the sources →](/methodology#m-data)
-- _link:_ [REVIEW Proposed inputs remain subject to human approval Cedar organizes source material and flags ambiguity. Cedar Impact performs the calculations after inputs and assumptions are reviewed. See how Cedar works →](/cedar)
+- _link:_ [REVIEW Proposed inputs remain subject to human approval Cedar AI organizes source material and flags ambiguity. Cedar Impact performs the calculations after inputs and assumptions are reviewed. See how Cedar AI works →](/cedar)
 - _link:_ [SECURITY Controls open to procurement review Lumecon is working toward a future SOC 2 Type II examination. No SOC 2 examination has been completed and no report is currently available. Read the current status →](/security)
 
 > _section: `get-started`_
@@ -322,7 +322,7 @@ Not sure what you would run first? Plan your first analysis, or write to contact
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -349,18 +349,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -372,10 +372,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -397,7 +397,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/why-lumecon
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 1236
+- **Visible words:** 1238
 
 ### Architecture (heading outline)
 
@@ -431,7 +431,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -571,7 +571,7 @@ What does this organization contribute to the economy around it, and what is the
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -598,18 +598,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -621,10 +621,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -638,16 +638,16 @@ We use optional analytics to improve Lumecon. Privacy Policy
 **Intended job of this page:** What does it cost, and why is the pricing shaped this way?
 
 - **Title:** Pricing | Lumecon
-- **Meta description** (155 chars): Every price on one page. Paid plans start at $1,000 a year with unlimited analyses, every supported U.S. geography and Cedar. Request Seed access for free.
+- **Meta description** (158 chars): Every price on one page. Paid plans start at $1,000 a year with unlimited analyses, every supported U.S. geography and Cedar AI. Request Seed access for free.
 - **og:title:** Lumecon pricing: one model, clear annual pricing
-- **og:description:** Every price on one page. Paid plans start at $1,000 a year with unlimited analyses, every supported U.S. geography and Cedar. Request Seed access for free.
+- **og:description:** Every price on one page. Paid plans start at $1,000 a year with unlimited analyses, every supported U.S. geography and Cedar AI. Request Seed access for free.
 - **og:image:** https://lumecon.ai/lumecon-og-image-1200x630.png
 - **og:image alt:** Lumecon. Economic impact analysis software for governments, enterprises and mission-driven organizations.
 - **Twitter card:** summary_large_image
 - **Canonical:** https://lumecon.ai/pricing
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, Product, FAQPage
-- **Visible words:** 1505
+- **Visible words:** 1516
 
 ### Architecture (heading outline)
 
@@ -678,7 +678,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -721,7 +721,7 @@ EVALUATE LUMECON WITH SEED
 
 **H2: Request Seed access.**
 
-Access is opening in waves. Once admitted, bring your documents, work with Cedar, build an analysis and review direct effects on the results page. Indirect, induced and total effects unlock on a paid plan.
+Access is opening in waves. Once admitted, bring your documents, work with Cedar AI, build an analysis and review direct effects on the results page. Indirect, induced and total effects unlock on a paid plan.
 
 - _link:_ [Request Seed access →](/signup?tier=free)
 No credit card, expiration or obligation.
@@ -738,7 +738,7 @@ $0 / YEAR
 
 1 USER
 
-Request free Seed access during the private beta. Once admitted, bring your documents, work with Cedar, build an analysis and see direct effects. Full results unlock on a paid plan.
+Request free Seed access during the private beta. Once admitted, bring your documents, work with Cedar AI, build an analysis and see direct effects. Full results unlock on a paid plan.
 
 - _link:_ [Request Seed access →](/signup?tier=free)
 
@@ -753,7 +753,7 @@ $1,000 / YEAR
 
 1 USER
 
-Cedar Impact in full, with Cedar, unlimited analyses and every supported U.S. geography.
+Cedar Impact in full, with Cedar AI, unlimited analyses and every supported U.S. geography.
 
 - _link:_ [Request Sprout access →](/signup?tier=sprout)
 
@@ -789,7 +789,7 @@ $7,500 / YEAR
 
 UNLIMITED USERS IN ONE ORGANIZATION
 
-Everything in Sapling, plus Cedar Grove, the evidence base for your organization’s economy, organizational context and Cedar calibration across the organization.
+Everything in Sapling, plus Cedar Grove, the evidence base for your organization’s economy, organizational context and Cedar AI calibration across the organization.
 
 - _link:_ [Request Tree access →](/signup?tier=tree)
 Client work is licensed at two levels: Sapling for a consultancy working within ten seats, reassigned as engagements change, and Tree for one past ten. An organization-wide license — a university, bank, CDFI or agency — is Tree, where seats are unlimited across the organization.
@@ -877,7 +877,7 @@ Slide to compare plans →
 - _label:_ Same
 - _label:_ Same
 - _label:_ Same
-- _label:_ CEDAR
+- _label:_ CEDAR AI
 - _label:_ Included
 - _label:_ Included
 - _label:_ Included for every collaborator
@@ -897,7 +897,7 @@ Slide to compare plans →
 - _label:_ Your own organization
 - _label:_ Included, up to 10 seats
 - _label:_ Included, unlimited seats
-Every paid plan includes Cedar Impact in full, on the same data foundation; Seed shows your direct effects. Prices include taxes and fees. Learn what Cedar does.
+Every paid plan includes Cedar Impact in full, on the same data foundation; Seed shows your direct effects. Prices include taxes and fees. Learn what Cedar AI does.
 
 
 > _section: `faq`_
@@ -923,7 +923,7 @@ Lumecon prices access by plan rather than by analysis complexity. Supported geog
 Because you should be able to tell whether software fits your budget without sitting through a sales process. We also spend less selling the platform and more improving it, which is why the price sits on this page instead of behind a call.
 
 - _disclosure:_ Can I actually try Lumecon before paying?
-Yes. Request Seed access during the private beta. When your place is ready, you can bring your documents, work with Cedar, build an analysis end to end and see direct effects on the real results page. Indirect, induced and total impact, and exports, unlock on a paid plan.
+Yes. Request Seed access during the private beta. When your place is ready, you can bring your documents, work with Cedar AI, build an analysis end to end and see direct effects on the real results page. Indirect, induced and total impact, and exports, unlock on a paid plan.
 
 Access opens in waves. There is no credit card or obligation.
 
@@ -932,7 +932,7 @@ Yes, at two levels, and the only question is how many of you there are.
 
 Sapling is the consultancy that fits inside ten seats. Cedar Commons doubles as a client intake and project workspace: invite clients and collaborators to supply what an analysis needs, keep the project data together and manage the work in one place, and reassign the ten seats as engagements change.
 
-Tree is the consultancy past ten. Seats are unlimited across the firm, and it adds Cedar calibration and Cedar Grove — the same license an institution takes.
+Tree is the consultancy past ten. Seats are unlimited across the firm, and it adds Cedar AI calibration and Cedar Grove — the same license an institution takes.
 
 - _disclosure:_ What is Cedar Grove, and why is it sold separately?
 Cedar Grove is the living evidence base for your organization’s economy: maintained public data, Lumecon collections and the records you govern, with every finding connected to its source, geography, method, vintage and limits. It is useful without Cedar Impact, so you can license it on its own for $2,500 a year per organization with unlimited teammates, and it comes with Tree.
@@ -943,7 +943,7 @@ Yes. Experienced economists can perform many of these calculations themselves, a
 Lumecon handles the surrounding data engineering, regionalization, validation, documentation, maintenance and workflow, so economists spend more time exercising economic judgment.
 
 - _disclosure:_ Do you license Lumecon to universities, banks and CDFIs?
-Yes, and it is Tree — the same organization-wide license every other Tree customer takes, not a separate license type. A university, a bank, a CDFI or a public agency is past ten people before it begins, so counting seats is theoretical — Tree makes them unlimited across the organization and adds Cedar Grove and Cedar calibration.
+Yes, and it is Tree — the same organization-wide license every other Tree customer takes, not a separate license type. A university, a bank, a CDFI or a public agency is past ten people before it begins, so counting seats is theoretical — Tree makes them unlimited across the organization and adds Cedar Grove and Cedar AI calibration.
 
 One group inside an organization is a different purchase from the organization itself. A single faculty member or analyst is a Sprout; a department, research group or lending team that needs shared projects is a Sapling. Tree is for when the license belongs to the organization rather than to the people currently using it.
 
@@ -969,7 +969,7 @@ Renewal, cancellation and notice terms will be stated in your order form or subs
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -996,18 +996,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -1019,10 +1019,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -1031,32 +1031,32 @@ We use optional analytics to improve Lumecon. Privacy Policy
 
 ---
 
-## `/cedar` — Cedar
+## `/cedar` — Cedar AI
 
-**Intended job of this page:** What is Cedar, the AI economic analyst, and what does it do?
+**Intended job of this page:** What is Cedar AI, the AI economic analyst, and what does it do?
 
-- **Title:** Cedar, the AI economic analyst | Lumecon
-- **Meta description** (151 chars): Cedar is Lumecon’s AI economic analyst, helping teams organize source material, structure reviewable inputs and explain results alongside Cedar Impact.
-- **og:description:** Cedar is Lumecon’s AI economic analyst, helping teams organize source material, structure reviewable inputs and explain results alongside Cedar Impact.
+- **Title:** Cedar AI, the AI economic analyst | Lumecon
+- **Meta description** (154 chars): Cedar AI is Lumecon’s AI economic analyst, helping teams organize source material, structure reviewable inputs and explain results alongside Cedar Impact.
+- **og:description:** Cedar AI is Lumecon’s AI economic analyst, helping teams organize source material, structure reviewable inputs and explain results alongside Cedar Impact.
 - **og:image:** https://lumecon.ai/lumecon-og-image-1200x630.png
 - **og:image alt:** Lumecon. Economic impact analysis software for governments, enterprises and mission-driven organizations.
 - **Twitter card:** summary_large_image
 - **Canonical:** https://lumecon.ai/cedar
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 498
+- **Visible words:** 515
 
 ### Architecture (heading outline)
 
-- **H1** Cedar turns source material into reviewable economic inputs.
-  - **H2** Cedar prepares source material for review.
+- **H1** Cedar AI turns source material into reviewable economic inputs.
+  - **H2** Cedar AI prepares source material for review.
   - **H2** Review mappings and assumptions before the model runs.
   - **H2** Keep organizational context with the project.
   - **H2** Built for review, privacy and accountability.
     - **H3** AI does not calculate impact figures
     - **H3** Terms are documented before sensitive records move
     - **H3** People approve inputs and assumptions
-  - **H2** Cedar supports each analysis while approval stays with the person running it.
+  - **H2** Cedar AI supports each analysis while approval stays with the person running it.
 
 ### Copy, in document order
 
@@ -1076,7 +1076,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -1086,43 +1086,43 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 
 > _section: `meth-hero`_
 
-CEDAR
+CEDAR AI
 
 
-**H1: Cedar turns source material into reviewable economic inputs.**
+**H1: Cedar AI turns source material into reviewable economic inputs.**
 
-Cedar is Lumecon’s AI economic analyst. It reads documents you select, proposes structured inputs, flags unresolved questions and helps explain results. Cedar Impact performs the economic calculations with approved inputs, while the person running the analysis reviews assumptions and approves the final result.
+Cedar AI is Lumecon’s AI economic analyst. It reads documents you select, proposes structured inputs, flags unresolved questions and helps explain results. Cedar Impact performs the economic calculations with approved inputs, while the person running the analysis reviews assumptions and approves the final result.
 
 - _link:_ [Request free access →](/signup?tier=free)
 - _image alt:_ The intake wizard on its details step, with three operations set up for a wind project.
-_caption:_ Cedar turns source material into reviewable economic inputs.
+_caption:_ Cedar AI turns source material into reviewable economic inputs.
 
-> _section: `How Cedar works`_
+> _section: `How Cedar AI works`_
 
 
 > _section: `tour-row`_
 
 
-**H2: Cedar prepares source material for review.**
+**H2: Cedar AI prepares source material for review.**
 
-Upload PDFs, spreadsheets and prior analyses. Cedar extracts candidate inputs, flags unresolved questions and keeps source references attached so a person can approve each value before it enters the model.
+Upload PDFs, spreadsheets and prior analyses. Cedar AI extracts candidate inputs, flags unresolved questions and keeps source references attached so a person can approve each value before it enters the model.
 
-- _image alt:_ The intake wizard asking for documents, with Cedar offering to pre-fill the intake from them.
-_caption:_ The wind project’s source documents uploading to Cedar, with a note about what to watch for. Shown with sample data.
+- _image alt:_ The intake wizard asking for documents, with Cedar AI offering to pre-fill the intake from them.
+_caption:_ The wind project’s source documents uploading to Cedar AI, with a note about what to watch for. Shown with sample data.
 
 **H2: Review mappings and assumptions before the model runs.**
 
-Cedar proposes industry mappings and organizes inputs; Cedar Impact calculates results only after review. The same workspace then helps explain findings for a council, grantmaker or board without hiding the assumptions behind them.
+Cedar AI proposes industry mappings and organizes inputs; Cedar Impact calculates results only after review. The same workspace then helps explain findings for a council, grantmaker or board without hiding the assumptions behind them.
 
 - _image alt:_ The details step with construction, utilities and professional services each set up as an operation.
-_caption:_ The same documents turned into operations. Cedar reports what is model ready and asks about the one figure still missing. Shown with sample data.
+_caption:_ The same documents turned into operations. Cedar AI reports what is model ready and asks about the one figure still missing. Shown with sample data.
 
 **H2: Keep organizational context with the project.**
 
-Cedar works from the source material and notes available within a project. Cedar Commons keeps projects, notes and collaborators together, while project permissions define who can open and change each analysis. In Cedar Grove, Cedar reads the same three layers of evidence with the provenance each carries: maintained public data, Cedar collections and the records your organization governs. Larger organizations can calibrate Cedar around their terminology and reporting needs.
+Cedar AI works from the source material and notes available within a project. Cedar Commons keeps projects, notes and collaborators together, while project permissions define who can open and change each analysis. In Cedar Grove, Cedar AI reads the same three layers of evidence with the provenance each carries: maintained public data, Cedar collections and the records your organization governs. Larger organizations can calibrate Cedar AI around their terminology and reporting needs.
 
-- _image alt:_ The Cedar Commons board, with completed analyses across an organization and the comment and Cedar activity on each.
-_caption:_ Cedar answers from inside any project on the board: who re-ran what, how the figures moved, what a reviewer flagged. Shown with sample data.
+- _image alt:_ The Cedar Commons board, with completed analyses across an organization and the comment and Cedar AI activity on each.
+_caption:_ Cedar AI answers from inside any project on the board: who re-ran what, how the figures moved, what a reviewer flagged. Shown with sample data.
 
 > _section: `meth-sec`_
 
@@ -1134,7 +1134,7 @@ ECONOMIC MODEL
 
 **H3: AI does not calculate impact figures**
 
-Cedar organizes inputs and explains outputs. Cedar Impact performs the calculations with a deterministic input-output model and approved assumptions.
+Cedar AI organizes inputs and explains outputs. Cedar Impact performs the calculations with a deterministic input-output model and approved assumptions.
 
 CUSTOMER DATA
 
@@ -1148,13 +1148,13 @@ HUMAN REVIEW
 
 **H3: People approve inputs and assumptions**
 
-Cedar helps extract, organize and classify candidate inputs from source material. Those inputs remain reviewable before they enter an analysis; once approved, Cedar Impact applies the documented methodology.
+Cedar AI helps extract, organize and classify candidate inputs from source material. Those inputs remain reviewable before they enter an analysis; once approved, Cedar Impact applies the documented methodology.
 
 
 > _section: `meth-mission`_
 
 
-**H2: Cedar supports each analysis while approval stays with the person running it.**
+**H2: Cedar AI supports each analysis while approval stays with the person running it.**
 
 Source material, proposed inputs, assumptions and final calculations remain available for human review throughout the workflow.
 
@@ -1169,7 +1169,7 @@ Source material, proposed inputs, assumptions and final calculations remain avai
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -1216,7 +1216,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/cedar-commons
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 724
+- **Visible words:** 726
 
 ### Architecture (heading outline)
 
@@ -1250,7 +1250,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -1369,7 +1369,7 @@ The starting guide helps you prepare: the first question, the records, and who c
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -1396,18 +1396,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -1419,10 +1419,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -1444,7 +1444,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/cedar-grove
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, Product
-- **Visible words:** 965
+- **Visible words:** 967
 
 ### Architecture (heading outline)
 
@@ -1489,7 +1489,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -1860,7 +1860,7 @@ Also from Lumecon. Use Grove to prepare evidence for Cedar Impact, then attach a
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -1887,18 +1887,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -1910,10 +1910,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -1935,7 +1935,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/methodology
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList, FAQPage
-- **Visible words:** 2785
+- **Visible words:** 2787
 
 ### Architecture (heading outline)
 
@@ -1978,7 +1978,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -2208,7 +2208,7 @@ Yes. Results are decision-support estimates and are labeled as such wherever the
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -2235,18 +2235,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -2258,10 +2258,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -2283,7 +2283,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/start
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, BreadcrumbList
-- **Visible words:** 1471
+- **Visible words:** 1473
 
 ### Architecture (heading outline)
 
@@ -2315,7 +2315,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -2549,7 +2549,7 @@ Or write to contact@lumecon.ai.
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -2576,18 +2576,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -2599,10 +2599,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -2624,7 +2624,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/naics
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, BreadcrumbList, DefinedTermSet
-- **Visible words:** 666
+- **Visible words:** 668
 
 ### Architecture (heading outline)
 
@@ -2648,7 +2648,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -2702,7 +2702,7 @@ Tribal Government is a Lumecon category rather than a two-digit NAICS sector. NA
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -2729,18 +2729,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -2752,10 +2752,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -2777,7 +2777,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/glossary
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList, DefinedTermSet
-- **Visible words:** 557
+- **Visible words:** 559
 
 ### Architecture (heading outline)
 
@@ -2801,7 +2801,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -2865,7 +2865,7 @@ For the calculations behind these terms, read the methodology. Cedar can also ex
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -2892,18 +2892,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -2915,10 +2915,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -2940,7 +2940,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/team
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, AboutPage, BreadcrumbList
-- **Visible words:** 375
+- **Visible words:** 377
 
 ### Architecture (heading outline)
 
@@ -2974,7 +2974,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -3112,7 +3112,7 @@ Read the methodology for Lumecon’s modeling approach. Read security for how Lu
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -3139,18 +3139,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -3162,10 +3162,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -3187,7 +3187,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/security
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage
-- **Visible words:** 443
+- **Visible words:** 445
 
 ### Architecture (heading outline)
 
@@ -3216,7 +3216,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -3317,7 +3317,7 @@ Government, Tribal, university and enterprise reviews differ. We will identify w
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -3344,18 +3344,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -3367,10 +3367,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -3392,7 +3392,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/ai-and-data-use
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 614
+- **Visible words:** 616
 
 ### Architecture (heading outline)
 
@@ -3424,7 +3424,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -3490,7 +3490,7 @@ Write to contact@lumecon.ai and a person will answer. This page will be kept con
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -3517,18 +3517,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -3540,10 +3540,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -3565,7 +3565,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/contact
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, BreadcrumbList, ContactPage
-- **Visible words:** 307
+- **Visible words:** 309
 
 ### Architecture (heading outline)
 
@@ -3591,7 +3591,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -3645,7 +3645,7 @@ Lumecon reads one inbox, so the routes above are subject lines rather than separ
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -3672,18 +3672,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -3695,10 +3695,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -3720,7 +3720,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/accessibility
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 392
+- **Visible words:** 394
 
 ### Architecture (heading outline)
 
@@ -3748,7 +3748,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -3800,7 +3800,7 @@ If any part of this site is difficult to use with assistive technology, or you s
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -3827,18 +3827,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -3850,10 +3850,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -3875,7 +3875,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/privacy
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 677
+- **Visible words:** 679
 
 ### Architecture (heading outline)
 
@@ -3906,7 +3906,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -3967,7 +3967,7 @@ We will update this policy as the service evolves. Material changes will be post
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -3994,18 +3994,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -4017,10 +4017,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -4042,7 +4042,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/terms
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 1045
+- **Visible words:** 1047
 
 ### Architecture (heading outline)
 
@@ -4080,7 +4080,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -4174,7 +4174,7 @@ We may update these terms as the service evolves; material changes will be notif
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -4201,18 +4201,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -4224,10 +4224,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
@@ -4273,7 +4273,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -4389,7 +4389,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -4454,7 +4454,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/choose-plan
 - **Robots:** noindex, nofollow
 - **Structured data:** Organization, WebSite, SoftwareApplication
-- **Visible words:** 233
+- **Visible words:** 236
 
 ### Architecture (heading outline)
 
@@ -4478,7 +4478,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -4493,9 +4493,9 @@ CHOOSE A PLAN
 
 Every paid plan runs the same economic model on the same data foundation. Choose the collaboration and data capabilities your team needs; you can change plans later.
 
-- _link:_ [Sprout For an individual analyst. $1,000 / year 1 USER Cedar Impact in full, Cedar and every supported geography Continue with Sprout →](/checkout?tier=sprout)
+- _link:_ [Sprout For an individual analyst. $1,000 / year 1 USER Cedar Impact in full, Cedar AI and every supported geography Continue with Sprout →](/checkout?tier=sprout)
 - _link:_ [Sapling RECOMMENDED For a team, or a consultancy serving clients. $2,500 / year UP TO 10 USERS Adds Cedar Commons, the shared project workspace, with external collaborators Continue with Sapling →](/checkout?tier=sapling)
-- _link:_ [Tree For a whole organization. $7,500 / year UNLIMITED USERS IN ONE ORGANIZATION Adds Cedar Grove, the evidence base for your organization’s economy, and Cedar calibration Continue with Tree →](/checkout?tier=tree)
+- _link:_ [Tree For a whole organization. $7,500 / year UNLIMITED USERS IN ONE ORGANIZATION Adds Cedar Grove, the evidence base for your organization’s economy, and Cedar AI calibration Continue with Tree →](/checkout?tier=tree)
 - _link:_ [Start free with Seed → See your direct effects free; full results unlock on any paid plan.](/signup?tier=free)
 Want the detail first? Compare plans. Buying for a firm or an institution? Client and institutional licensing.
 
@@ -4508,7 +4508,7 @@ Want the detail first? Compare plans. Buying for a firm or an institution? Clien
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -4555,7 +4555,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/checkout
 - **Robots:** noindex, nofollow
 - **Structured data:** Organization, WebSite, SoftwareApplication
-- **Visible words:** 212
+- **Visible words:** 213
 
 ### Architecture (heading outline)
 
@@ -4579,7 +4579,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -4657,7 +4657,7 @@ You are purchasing the Sprout plan: $1,000 due today, billed annually. Your subs
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -4728,7 +4728,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -4767,7 +4767,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/404
 - **Robots:** noindex, nofollow
 - **Structured data:** Organization, WebSite, SoftwareApplication
-- **Visible words:** 103
+- **Visible words:** 105
 
 ### Architecture (heading outline)
 
@@ -4791,7 +4791,7 @@ _Lines marked **[conditional]** are hidden by default and appear only in some st
 - _link:_ [Log in](/login)
 - _link:_ [Request access](/signup)
 - _button:_ Menu
-- **[conditional]** ProductCedar ImpactCedarCedar CommonsCedar GroveNot sure where to start? Plan your first analysis
+- **[conditional]** ProductCedar ImpactCedar AICedar CommonsCedar GroveNot sure where to start? Plan your first analysis
 - **[conditional]** Why LumeconWhy LumeconOur teamSecurity and data governanceContact
 - **[conditional]** Pricing
 - **[conditional]** ResourcesPlan your first analysisMethodologyIndustry sectorsGlossary
@@ -4818,7 +4818,7 @@ Check the address or return to the Lumecon homepage.
 PRODUCT
 
 - Cedar Impact
-- Cedar
+- Cedar AI
 - Cedar Commons
 - Cedar Grove
 - Pricing
@@ -4845,18 +4845,18 @@ LEGAL
 - _button:_ Privacy choices
 - _link:_ [LinkedIn](https://www.linkedin.com/company/lumecon-ai)
 - _link:_ [contact@lumecon.ai](mailto:contact@lumecon.ai)
-- _button:_ Ask Cedar Lumecon
-**[conditional]** Hi, I'm Cedar. I'm here to help with anything about Lumecon or economic impact analysis.
+- _button:_ Ask Cedar AI Lumecon
+**[conditional]** Hi, I'm Cedar AI. I'm here to help with anything about Lumecon or economic impact analysis.
 
 
 > _section: `cedar-chat__header`_
 
-- _label:_ **[conditional]** Ask CedarOnlineLumecon site · Questions about Lumecon
+- _label:_ **[conditional]** Ask Cedar AIOnlineLumecon site · Questions about Lumecon
 - _image alt:_ (no alt)
-**[conditional]** Hi, I'm Cedar. Ask me anything about Lumecon, or tap a prompt to start.
+**[conditional]** Hi, I'm Cedar AI. Ask me anything about Lumecon, or tap a prompt to start.
 
 - _button:_ What is Lumecon?
-- _button:_ What is Cedar?
+- _button:_ What is Cedar AI?
 - _button:_ How much does it cost?
 - _button:_ How is this different from IMPLAN?
 - _button:_ How long does an analysis take?
@@ -4868,10 +4868,10 @@ LEGAL
 - _button:_ Can it support grant applications?
 - _button:_ How do cities and counties use it?
 - _button:_ How do state agencies use it?
-- _button:_ Free vs paid Cedar?
+- _button:_ Free vs paid Cedar AI?
 - _button:_ See more options
-- _label:_ **[conditional]** Ask Cedar
-**[conditional]** Cedar can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
+- _label:_ **[conditional]** Ask Cedar AI
+**[conditional]** Cedar AI can make mistakes. Verify important details against linked pages or with our team. This site chat does not run analyses.
 
 We use optional analytics to improve Lumecon. Privacy Policy
 
