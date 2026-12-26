@@ -370,7 +370,7 @@ const TEAM: Person[] = [
     photo: '/team/francesca-agnes.webp?v=2026-09-27',
     education: ['BS, Biology, University of Illinois Urbana-Champaign'],
     experience: [
-      'Builds the intake and assumption-review systems that help Cedar turn organizational records into structured, reviewable analysis.',
+      'Builds the intake and assumption-review systems that help Cedar AI turn organizational records into structured, reviewable analysis.',
       'Also contributes to Lira, an AI wearable company.',
     ],
     summary:
@@ -380,28 +380,6 @@ const TEAM: Person[] = [
     ],
     alumniOf: ['University of Illinois Urbana-Champaign'],
     currentAffiliations: ['Lira'],
-  },
-  {
-    slug: 'kaylyn-lee',
-    name: 'Kaylyn Lee',
-    initials: 'KL',
-    group: 'team',
-    title: 'Platform Lead',
-    email: 'kaylyn.lee@lumecon.ai',
-    linkedin: 'https://www.linkedin.com/in/kaylynlee',
-    photo: '/team/kaylyn-lee.webp',
-    education: ['BS, Computer Science, minor in Business, Cornell University'],
-    currentAffiliations: ['Lira'],
-    experience: [
-      'Builds the platform organizations use to scope, run and revisit analyses.',
-      'Also contributes to Lira, an AI wearable company.',
-    ],
-    summary:
-      "Leads development of the Lumecon platform experience. Holds a bachelor's in Computer Science, with a minor in Business, from Cornell University.",
-    bio: [
-      "Kaylyn Lee leads development of the Lumecon platform experience, helping turn the company's economic impact tools into an organized, usable, customer-facing product. She holds a bachelor's degree in Computer Science, with a minor in Business, from Cornell University.",
-    ],
-    alumniOf: ['Cornell University'],
   },
   {
     slug: 'brian-kim',

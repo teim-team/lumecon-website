@@ -44,7 +44,6 @@ const PEOPLE = [
   ['laurel', 'laurel-wheeler'],
   ['isabella', 'isabella-agnes'],
   ['francesca', 'francesca-agnes'],
-  ['kaylyn', 'kaylyn-lee'],
   ['brian', 'brian-kim'],
   ['vod', 'vod-vilfort'],
   ['havala', 'havala-hanson'],

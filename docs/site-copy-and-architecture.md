@@ -24,7 +24,7 @@ House rules the copy must keep: no ampersands in visible copy; "analysis" not "s
 | Page | Words | Title | Meta description length |
 |---|---:|---|---:|
 | `/` | 841 | Lumecon \| The Intelligent Economic Analysis Platform | 157 |
-| `/why-lumecon` | 1238 | Why Lumecon \| Lumecon | 239 |
+| `/why-lumecon` | 1224 | Why Lumecon \| Lumecon | 239 |
 | `/pricing` | 1516 | Pricing \| Lumecon | 158 |
 | `/cedar` | 515 | Cedar AI, the AI economic analyst \| Lumecon | 154 |
 | `/cedar-commons` | 726 | Cedar Commons, the shared project workspace \| Lumecon | 237 |
@@ -33,7 +33,7 @@ House rules the copy must keep: no ampersands in visible copy; "analysis" not "s
 | `/start` | 1473 | Plan your first analysis \| Lumecon | 165 |
 | `/naics` | 668 | Industry sectors \| Lumecon | 146 |
 | `/glossary` | 559 | Glossary \| Lumecon | 142 |
-| `/team` | 377 | Team \| Lumecon | 115 |
+| `/team` | 374 | Team \| Lumecon | 115 |
 | `/security` | 445 | Security \| Lumecon | 118 |
 | `/ai-and-data-use` | 616 | AI and Data Use \| Lumecon | 133 |
 | `/contact` | 309 | Contact \| Lumecon | 145 |
@@ -46,7 +46,7 @@ House rules the copy must keep: no ampersands in visible copy; "analysis" not "s
 | `/checkout` | 213 | Checkout \| Lumecon | 81 |
 | `/welcome` | 61 | Welcome to Lumecon | 32 |
 | `/404` | 105 | Page Not Found \| Lumecon | 141 |
-| **Total** | **16137** | | |
+| **Total** | **16120** | | |
 
 ## Crawler metadata audit
 
@@ -397,7 +397,7 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/why-lumecon
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, WebPage, BreadcrumbList
-- **Visible words:** 1238
+- **Visible words:** 1224
 
 ### Architecture (heading outline)
 
@@ -544,8 +544,7 @@ The model, the data and the software are built by people who did this work somew
 - Elijah Moreno FOUNDER AND CEO Eight years producing tribal economic-impact studies and related public-policy research.
 - Laurel Wheeler PRINCIPAL ECONOMIST Economist at the Center for Indian Country Development at the Federal Reserve Bank of Minneapolis before joining Lumecon.
 - Isabella Agnes PRINCIPAL DATA SCIENTIST Builds Lumecon's regional input-output models and multiplier system, connecting source data to reviewable economic impact estimates.
-- Francesca Agnes CEDAR SYSTEMS LEAD Builds the intake and assumption-review systems that help Cedar turn organizational records into structured, reviewable analysis.
-- Kaylyn Lee PLATFORM LEAD Builds the platform organizations use to scope, run and revisit analyses.
+- Francesca Agnes CEDAR SYSTEMS LEAD Builds the intake and assumption-review systems that help Cedar AI turn organizational records into structured, reviewable analysis.
 Degrees, prior posts and published work for everyone here.
 
 
@@ -2940,14 +2939,13 @@ We use optional analytics to improve Lumecon. Privacy Policy
 - **Canonical:** https://lumecon.ai/team
 - **Robots:** index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 - **Structured data:** Organization, WebSite, SoftwareApplication, AboutPage, BreadcrumbList
-- **Visible words:** 377
+- **Visible words:** 374
 
 ### Architecture (heading outline)
 
 - **H1** The people behind Lumecon’s models, data and platform.
   - **H2** The people who build Lumecon
     - **H3** Elijah Moreno
-    - **H3** 
     - **H3** 
     - **H3** 
     - **H3** 
@@ -3003,7 +3001,6 @@ TEAM
 - Laurel PRINCIPAL ECONOMIST
 - Isabella PRINCIPAL DATA SCIENTIST
 - Francesca CEDAR SYSTEMS LEAD
-- Kaylyn PLATFORM LEAD
 ADVISORS
 
 - Brian ENGINEERING ADVISOR
@@ -3052,12 +3049,6 @@ elijah.moreno@lumecon.ai LinkedIn Scholar
 
 
 > _section: `Francesca Agnes`_
-
-
-**H3: **
-
-
-> _section: `Kaylyn Lee`_
 
 
 **H3: **
