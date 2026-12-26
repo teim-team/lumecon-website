@@ -469,7 +469,7 @@ test('why lumecon shows the staff with a real line each, and the portraits load'
     for (const el of document.querySelectorAll('[class*="reveal"]')) el.classList.add('is-in');
   });
   const people = page.locator('.why-person');
-  await expect(people).toHaveCount(5);
+  await expect(people).toHaveCount(4);
   await people.first().scrollIntoViewIfNeeded();
   await page.waitForTimeout(400);
   const rows = await people.evaluateAll((nodes) =>
@@ -1778,7 +1778,8 @@ test('team page picks a person and shows that person', async ({ page }) => {
   // than an error, so check they actually decoded. They are lazy, so the
   // page has to be scrolled before they are asked for.
   const faces = page.locator('[data-face]');
-  await expect(faces).toHaveCount(8);
+  await expect(faces).toHaveCount(7);
+  await expect(page.locator('[data-face="kaylyn-lee"], [data-person="kaylyn-lee"]')).toHaveCount(0);
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   await expect
     .poll(() =>
@@ -1823,7 +1824,7 @@ test('team page picks a person and shows that person', async ({ page }) => {
   }
 
   // A credential belongs under Education, not appended to a name: with
-  // suffixes on three of eight, the roster looked like it ranked itself.
+  // suffixes on three of the roster, the roster looked like it ranked itself.
   const names = await page
     .locator('.pcard__name')
     .evaluateAll((nodes) => nodes.map((n) => (n.textContent || '').trim()));
@@ -1845,7 +1846,6 @@ test('team page picks a person and shows that person', async ({ page }) => {
     'laurel-wheeler': 'Principal Economist',
     'isabella-agnes': 'Principal Data Scientist',
     'francesca-agnes': 'Cedar Systems Lead',
-    'kaylyn-lee': 'Platform Lead',
     'brian-kim': 'Engineering Advisor',
     'vod-vilfort': 'Methodology Advisor',
     'havala-hanson': 'Data Governance Advisor',
@@ -1897,7 +1897,7 @@ test('team page picks a person and shows that person', async ({ page }) => {
   // current one the band jumped 276px at 1440 and 478px at 1100 the
   // moment a reader clicked away from the default.
   const bandHeights: number[] = [];
-  for (const slug of ['elijah-moreno', 'kaylyn-lee', 'brian-kim', 'laurel-wheeler']) {
+  for (const slug of ['elijah-moreno', 'francesca-agnes', 'brian-kim', 'laurel-wheeler']) {
     await page.locator(`[data-face="${slug}"]`).click();
     bandHeights.push(Math.round((await page.locator('.team-band').boundingBox())?.height ?? 0));
   }
@@ -1951,7 +1951,7 @@ test('team page picks a person and shows that person', async ({ page }) => {
   await page.locator('[data-face="brian-kim"]').click();
   await expect(page.locator('[data-person="brian-kim"] a[href^="mailto:"]')).toHaveCount(0);
 
-  // Profile links are the founder-supplied addresses. Seven people have
+  // Profile links are the founder-supplied addresses. Six people have
   // LinkedIn and Vod Vilfort has none, which is a fact about him rather
   // than a gap to be filled from a search result.
   const linkedin = await page
@@ -1967,7 +1967,6 @@ test('team page picks a person and shows that person', async ({ page }) => {
     'laurel-wheeler': 'https://www.linkedin.com/in/laurel-wheeler',
     'isabella-agnes': 'https://www.linkedin.com/in/maria-isabella-agnes-741569b7',
     'francesca-agnes': 'https://www.linkedin.com/in/francesca-agnes-a8106722b',
-    'kaylyn-lee': 'https://www.linkedin.com/in/kaylynlee',
     'brian-kim': 'https://www.linkedin.com/in/brian-kim-1a543466',
     'vod-vilfort': null,
     'havala-hanson': 'https://www.linkedin.com/in/havala-hanson',
@@ -2078,7 +2077,7 @@ test('contact shows the people it promises, and only the staff', async ({ page }
   // The headline says "Talk to a person" and the page showed none, which
   // also left the house hero band mostly empty under two lines of text.
   const faces = page.locator('.contact-faces img');
-  await expect(faces).toHaveCount(5);
+  await expect(faces).toHaveCount(4);
   const names = await faces.evaluateAll((nodes) =>
     nodes.map((n) => (n as HTMLImageElement).alt),
   );
